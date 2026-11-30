@@ -1,0 +1,902 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>운정퍼스트치과의원</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="파주 운정 초롱꽃마을 13단지 앞 운정퍼스트치과의원. 통합치의학과 전문의, 콘빔CT 정밀 진단, 화요일 야간진료(20시까지), 비급여 진료비 공개.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;650;750&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+/* Layout: clean white clinic with soft-teal washes; asymmetric hero with a live 3D tooth you can turn; one signature = sticky 3D stage that morphs
+   by treatment as you scroll (implant / resin / crown materials / scaling). Coral only for "call/book" actions. Rounded, airy, friendly. */
+:root{
+  --bg:#FFFFFF; --wash:#EEF7F5; --wash-2:#DCEFEB; --card:#FFFFFF;
+  --ink:#12302D; --ink-2:#4E6662; --line:#D7E6E2;
+  --teal:#1C8C85; --teal-deep:#0E4743; --teal-ink:#FFFFFF;
+  --coral:#EE6E52; --coral-ink:#FFFFFF;
+  --ok:#1E9E62; --closed:#8A9C99; --gold:#C79A2E;
+  --f-display:"Hahmlet","Noto Serif KR",Georgia,serif;
+  --f-sans:"Pretendard Variable","Pretendard",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --step-0:1.0625rem; --step-1:1.3rem; --step-2:1.7rem; --step-3:clamp(1.9rem,3.6vw,2.7rem); --step-4:clamp(2.3rem,5.4vw,4.2rem);
+  --wrap:1200px; --r-lg:28px; --r:18px; --r-sm:12px;
+  --shadow:0 18px 50px -28px rgba(14,71,67,.35);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0C1A19; --wash:#112624; --wash-2:#16322F; --card:#13221F;
+  --ink:#E6F2EF; --ink-2:#9FB8B3; --line:#23403C;
+  --teal:#4CC3B8; --teal-deep:#9BE3DA; --teal-ink:#06201D;
+  --coral:#FF8E74; --coral-ink:#2A0E07; --ok:#5FD49A; --closed:#6F8783; --gold:#E2BC5C;
+  --shadow:0 18px 50px -28px rgba(0,0,0,.8); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0C1A19; --wash:#112624; --wash-2:#16322F; --card:#13221F;
+  --ink:#E6F2EF; --ink-2:#9FB8B3; --line:#23403C;
+  --teal:#4CC3B8; --teal-deep:#9BE3DA; --teal-ink:#06201D;
+  --coral:#FF8E74; --coral-ink:#2A0E07; --ok:#5FD49A; --closed:#6F8783; --gold:#E2BC5C;
+  --shadow:0 18px 50px -28px rgba(0,0,0,.8); color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-sans);font-size:var(--step-0);line-height:1.7;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{margin:0;text-wrap:balance}
+h1,h2{font-family:var(--f-display);font-weight:650;letter-spacing:-.03em;line-height:1.22}
+h2{font-size:var(--step-3)}
+h3{font-size:var(--step-1);font-weight:700;letter-spacing:-.02em;line-height:1.4}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+.num{font-variant-numeric:tabular-nums}
+.muted{color:var(--ink-2)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:40;background:var(--bg)}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.logo .mark{width:40px;height:40px;border-radius:12px;overflow:hidden;background:#FFFFFF;flex:none;border:1px solid var(--line);position:relative}
+.logo .mark img{width:100%;height:100%;object-fit:cover;display:block}
+.logo .mark.nomark{background:var(--teal)}
+.logo b{display:block;font-family:var(--f-display);font-size:1.15rem;font-weight:750;letter-spacing:-.03em;line-height:1.1;color:var(--teal-deep)}
+.logo small{display:block;font-size:.76rem;color:var(--ink-2)}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{text-decoration:none;font-weight:600;font-size:.98rem;color:var(--ink-2);padding:8px 12px;border-radius:999px}
+.nav a:hover{color:var(--ink);background:var(--wash)}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:.9rem;font-weight:600;padding:7px 12px;border-radius:999px;background:var(--wash);white-space:nowrap}
+.status i{width:9px;height:9px;border-radius:50%;background:var(--closed);flex:none}
+.status.open i{background:var(--ok);box-shadow:0 0 0 4px color-mix(in srgb,var(--ok) 25%,transparent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:12px 22px;border-radius:999px;font-family:inherit;font-weight:700;font-size:1rem;text-decoration:none;cursor:pointer;border:1.5px solid var(--line);background:var(--card);color:var(--ink);white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn:hover{border-color:var(--teal)}
+.btn.coral{background:var(--coral);border-color:var(--coral);color:var(--coral-ink)}
+.btn.coral:hover{filter:brightness(1.05)}
+.btn.teal{background:var(--teal);border-color:var(--teal);color:var(--teal-ink)}
+@media (max-width:1080px){.nav{display:none}.top .status{margin-left:auto}}
+@media (max-width:560px){.status .det{display:none}.top .wrap{height:64px;gap:10px}.top .call-top{display:none}.logo small{display:none}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding-block:56px 40px;background:radial-gradient(120% 90% at 85% 10%,var(--wash-2) 0,transparent 55%),radial-gradient(70% 60% at 0% 100%,var(--wash) 0,transparent 60%),var(--bg)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:24px;align-items:center}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:.9rem;font-weight:600;color:var(--teal-deep);background:color-mix(in srgb,var(--teal) 12%,var(--bg));padding:6px 12px;border-radius:999px}
+.hero h1{font-size:var(--step-4);color:var(--teal-deep)}
+.hero h1 em{font-style:normal;color:var(--coral)}
+.hero .lede{margin-top:20px;font-size:1.12rem;color:var(--ink-2);max-width:30em}
+.hero .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.stage-hero{position:relative;aspect-ratio:1/1;max-width:100%;min-height:320px}
+.stage-hero canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}
+.stage-hero canvas:active{cursor:grabbing}
+.halo{position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle at 50% 45%,color-mix(in srgb,var(--teal) 22%,transparent) 0,transparent 62%)}
+.float{position:absolute;z-index:2;background:var(--card);border-radius:16px;padding:12px 16px;box-shadow:var(--shadow);font-size:.92rem;line-height:1.4;display:flex;gap:10px;align-items:center;pointer-events:none}
+.float b{display:block;font-size:1rem}
+.float .ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--wash);color:var(--teal);flex:none}
+.float .ic svg{width:20px;height:20px}
+.f1{top:12%;left:0}
+.f2{bottom:14%;right:0}
+.drag-hint{position:absolute;left:50%;bottom:2%;transform:translateX(-50%);z-index:2;font-size:.85rem;color:var(--ink-2);background:color-mix(in srgb,var(--bg) 80%,transparent);padding:5px 12px;border-radius:999px;white-space:nowrap;display:flex;gap:6px;align-items:center}
+.drag-hint svg{width:16px;height:16px}
+.fallback{position:absolute;inset:18%;display:none}
+.no-gl .fallback{display:block}
+.no-gl canvas,.no-gl .drag-hint{display:none}
+
+/* quick info */
+.quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:36px}
+.q{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;text-decoration:none;min-width:0}
+.q:hover{border-color:var(--teal)}
+.q .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--wash);color:var(--teal);flex:none}
+.q .ic svg{width:22px;height:22px}
+.q b{display:block;font-size:1rem;line-height:1.35}
+.q span{display:block;font-size:.88rem;color:var(--ink-2);line-height:1.4}
+
+/* section heads */
+section.sec{padding-block:96px}
+.sec.wash{background:var(--wash)}
+.head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 48px;align-items:end;margin-bottom:44px}
+.head p{color:var(--ink-2);font-size:1.05rem}
+.tag{display:inline-block;font-size:.95rem;font-weight:700;color:var(--teal);margin-bottom:12px}
+
+/* 3D explorer */
+.explore{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:start}
+.stage{position:sticky;top:96px;height:min(640px,calc(100vh - 120px));border-radius:var(--r-lg);background:radial-gradient(80% 70% at 50% 40%,var(--card) 0,var(--wash-2) 100%);overflow:hidden;border:1px solid var(--line)}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}
+.stage .label{position:absolute;top:18px;left:18px;right:18px;display:flex;justify-content:space-between;gap:10px;align-items:flex-start;z-index:2;pointer-events:none}
+.stage .label b{font-family:var(--f-display);font-size:1.35rem;color:var(--teal-deep);background:color-mix(in srgb,var(--card) 85%,transparent);padding:6px 14px;border-radius:12px}
+.stage .label span{font-size:.85rem;color:var(--ink-2);background:color-mix(in srgb,var(--card) 85%,transparent);padding:5px 10px;border-radius:999px;white-space:nowrap}
+.mat{position:absolute;left:16px;right:16px;bottom:16px;z-index:2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;background:color-mix(in srgb,var(--card) 92%,transparent);border-radius:16px;padding:6px;box-shadow:var(--shadow)}
+.mat button{appearance:none;border:0;background:transparent;font-family:inherit;color:var(--ink-2);font-weight:650;font-size:.95rem;padding:10px 4px;border-radius:11px;cursor:pointer;display:grid;gap:2px;justify-items:center}
+.mat button small{font-weight:500;font-size:.78rem}
+.mat button[aria-pressed="true"]{background:var(--teal);color:var(--teal-ink)}
+.mat[hidden]{display:none}
+.steps{display:grid;gap:20px}
+.step{min-height:78vh;display:flex;flex-direction:column;justify-content:center;gap:16px;padding:28px 0}
+.step-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:32px;display:grid;gap:16px;transition:border-color .3s,box-shadow .3s}
+.step.active .step-card{border-color:var(--teal);box-shadow:var(--shadow)}
+.step-card h3{font-family:var(--f-display);font-size:var(--step-2);font-weight:650;color:var(--teal-deep)}
+.step-card p{color:var(--ink-2)}
+.step-card .go{justify-self:start;appearance:none;font-family:inherit;border:0;background:var(--wash);color:var(--teal-deep);font-weight:700;font-size:.95rem;padding:9px 16px;border-radius:999px;cursor:pointer}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;counter-reset:f}
+.flow li{background:var(--wash);border-radius:var(--r-sm);padding:12px 14px;font-size:.92rem;line-height:1.45;counter-increment:f}
+.flow li::before{content:counter(f);display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--teal);color:var(--teal-ink);font-size:.78rem;font-weight:700;margin-right:6px;vertical-align:1px}
+.price-chip{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.95rem}
+.price-chip span{color:var(--ink-2)}
+.price-chip b{color:var(--ink)}
+
+/* doctor + cbct */
+.doc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.doc-card{background:var(--card);border-radius:var(--r-lg);overflow:hidden;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);border:1px solid var(--line)}
+.photo{position:relative;background:repeating-linear-gradient(135deg,transparent 0 14px,color-mix(in srgb,var(--line) 70%,transparent) 14px 15px),var(--wash-2);min-height:280px;display:flex;align-items:flex-end;max-width:100%}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo:has(img)>span{display:none}
+.photo>span{position:relative;margin:14px;font-size:.85rem;background:var(--card);color:var(--ink-2);padding:5px 11px;border-radius:999px}
+.doc-body{padding:30px 28px;display:grid;gap:14px;align-content:start}
+.doc-body h3{font-family:var(--f-display);font-size:var(--step-2);font-weight:650;color:var(--teal-deep)}
+.badge{display:inline-flex;align-items:center;gap:6px;justify-self:start;font-size:.88rem;font-weight:700;background:var(--teal);color:var(--teal-ink);padding:5px 12px;border-radius:999px}
+.checks{display:grid;gap:8px}
+.checks li{display:flex;gap:10px;align-items:flex-start;font-size:.98rem}
+.checks svg{width:20px;height:20px;color:var(--teal);flex:none;margin-top:4px}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+.gallery .photo{margin:0;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:4/3;min-height:0}
+.gallery figcaption{position:relative;margin:14px;font-size:.92rem;font-weight:650;background:color-mix(in srgb,var(--card) 92%,transparent);padding:6px 12px;border-radius:999px}
+.photo:not(:has(img)) figcaption{display:none}
+.entr{margin-top:18px;border-radius:18px;overflow:hidden;aspect-ratio:16/11;min-height:0}
+.entr img{object-position:50% 70%}
+.entr figcaption{position:relative;margin:12px;font-size:.9rem;font-weight:650;background:color-mix(in srgb,var(--card) 92%,transparent);padding:5px 12px;border-radius:999px}
+.cbct{background:var(--teal-deep);color:#EAF7F5;border-radius:var(--r-lg);padding:32px;display:grid;gap:18px;align-content:start;position:relative;overflow:hidden}
+:root[data-theme="dark"] .cbct{background:#123C38}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cbct{background:#123C38}}
+.cbct h3{font-family:var(--f-display);font-size:var(--step-2);font-weight:650;color:#FFFFFF}
+.cbct p{color:#C9E6E1}
+.cbct .scan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.cbct .scan div{background:rgba(255,255,255,.08);border-radius:14px;padding:14px}
+.cbct .scan b{display:block;color:#FFFFFF;font-size:1.02rem}
+.cbct .scan span{font-size:.88rem;color:#B9DCD6;line-height:1.45;display:block;margin-top:4px}
+.cbct-in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:22px;align-items:stretch}
+.cbct-in .txt{display:grid;gap:16px;align-content:start}
+.cbct .shot{border-radius:16px;overflow:hidden;background:rgba(255,255,255,.1);min-height:220px;position:relative;max-width:100%}
+.cbct .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cbct svg.ring{position:absolute;right:-60px;top:-60px;width:240px;height:240px;opacity:.25}
+
+/* pricing */
+.price-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:start}
+.table-box{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden}
+.table-scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:520px}
+caption{text-align:left;padding:22px 24px 6px;font-weight:700;font-size:1.1rem}
+th,td{text-align:left;padding:14px 24px;border-bottom:1px solid var(--line);font-size:.98rem;vertical-align:top}
+thead th{font-size:.88rem;color:var(--ink-2);font-weight:600;background:var(--wash)}
+td.won{text-align:right;font-weight:700;white-space:nowrap}
+th.won{text-align:right}
+tbody th{font-weight:650;white-space:nowrap}
+tr.grp td,tr.grp th{border-top:2px solid var(--line)}
+tbody tr:last-child td,tbody tr:last-child th{border-bottom:0}
+.side{display:grid;gap:16px}
+.mini{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.mini h3{font-size:1.1rem;margin-bottom:12px}
+.mini dl{margin:0;display:grid;gap:8px}
+.mini dl div{display:flex;justify-content:space-between;gap:12px;font-size:.98rem}
+.mini dd{margin:0;font-weight:700}
+.mini p{font-size:.95rem;color:var(--ink-2)}
+.pay{display:flex;flex-wrap:wrap;gap:8px}
+.pay li{border:1.5px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:650;font-size:.95rem}
+
+/* reviews */
+.rv-top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px 48px;align-items:center;margin-bottom:28px}
+.score{display:flex;align-items:baseline;gap:8px;font-family:var(--f-display)}
+.score strong{font-size:clamp(3.6rem,8vw,5.4rem);font-weight:650;line-height:1;color:var(--teal-deep);letter-spacing:-.04em}
+.score span{font-size:1.3rem;color:var(--ink-2)}
+.stars{display:flex;gap:3px;color:var(--gold);margin-top:8px}
+.stars svg{width:22px;height:22px}
+.kw{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.kw li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:600;font-size:.95rem}
+.rv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.rv figure{margin:0;background:var(--card);border-radius:var(--r-lg);padding:28px 30px;display:grid;gap:14px;align-content:start;border:1px solid var(--line)}
+.rv figure header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.rv figure header b{font-size:1.08rem;color:var(--teal-deep)}
+.rv figure .stars{margin:0}
+.rv figure .stars svg{width:17px;height:17px}
+.rv blockquote{margin:0;font-size:1.06rem;line-height:1.8}
+.rv figcaption{font-size:.9rem;color:var(--ink-2)}
+.fine{margin-top:18px;font-size:.9rem;color:var(--ink-2)}
+
+/* visit */
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:30px}
+.panel h3{margin-bottom:18px}
+.week{display:grid;gap:4px}
+.day{display:grid;grid-template-columns:4.6em minmax(0,1fr) 8.6em;gap:12px;align-items:center;padding:9px 10px;border-radius:12px}
+.day.is-today{background:var(--wash)}
+.day .d{font-weight:700}
+.day .d small{font-weight:600;color:var(--coral);margin-left:4px;font-size:.8rem}
+.bar{position:relative;height:14px;border-radius:7px;background:color-mix(in srgb,var(--line) 75%,transparent)}
+.bar i{position:absolute;top:0;bottom:0;border-radius:7px;background:var(--teal)}
+.bar .brk{position:absolute;top:-1px;bottom:-1px;background:var(--card);border-left:2px solid var(--card);border-right:2px solid var(--card)}
+.day.night .bar i{background:linear-gradient(90deg,var(--teal) 70%,var(--coral))}
+.day.off .bar{background:repeating-linear-gradient(90deg,var(--line) 0 6px,transparent 6px 12px)}
+.day .t{text-align:right;font-size:.98rem;line-height:1.35}
+.day .t small{display:block;font-size:.8rem;color:var(--ink-2)}
+.day.off .t{color:var(--closed)}
+.axis{display:grid;grid-template-columns:4.6em minmax(0,1fr) 8.6em;gap:12px;padding:2px 10px 0;font-size:.8rem;color:var(--ink-2)}
+.axis div{position:relative;height:1.3em}
+.axis div span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:.88rem;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:16px;height:8px;border-radius:4px;display:inline-block}
+.notice{margin-top:16px;background:color-mix(in srgb,var(--coral) 10%,var(--card));border-radius:14px;padding:14px 16px;font-size:.95rem}
+.notice b{color:var(--coral)}
+.holi{margin-top:12px;font-size:.88rem;color:var(--ink-2)}
+.addr{font-size:1.08rem;font-weight:650}
+.landmark{margin-top:6px;color:var(--ink-2);font-size:.98rem}
+.copy{appearance:none;font-family:inherit;border:1px solid var(--line);background:var(--wash);color:var(--ink);border-radius:8px;padding:2px 10px;font-size:.85rem;cursor:pointer;margin-left:6px;vertical-align:1px}
+.map{margin-top:18px;border-radius:18px;overflow:hidden;background:var(--wash);max-width:100%}
+.map svg{display:block;width:100%;height:auto}
+.maplinks{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.maplinks .btn{min-height:58px;border:0;font-size:1.02rem}
+.maplinks .naver{background:#03A94D;color:#FFFFFF}
+.maplinks .kakao{background:#FEE500;color:#191919}
+.sub-h{font-weight:700;margin:26px 0 10px;font-size:1.05rem}
+.park{display:grid;gap:10px;counter-reset:p}
+.park li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:start;background:var(--wash);border-radius:14px;padding:14px 16px}
+.park li::before{counter-increment:p;content:"P" counter(p);width:34px;height:34px;border-radius:9px;background:var(--teal);color:var(--teal-ink);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.park li:last-child::before{content:"!";background:var(--coral);color:var(--coral-ink)}
+.park b{display:block}
+.park span{font-size:.94rem;color:var(--ink-2)}
+.rows li{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid var(--line);font-size:.98rem}
+.rows li:last-child{border-bottom:0}
+.rows li span{color:var(--ink-2);white-space:nowrap}
+
+/* channels + footer */
+.channels{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:24px}
+.ch{border-radius:var(--r-lg);padding:28px;display:grid;gap:12px;align-content:space-between;min-height:180px;text-decoration:none}
+.ch.cta{background:var(--teal-deep);color:#FFFFFF}
+:root[data-theme="dark"] .ch.cta{background:#123C38}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ch.cta{background:#123C38}}
+.ch.cta h3{font-family:var(--f-display);font-size:var(--step-2);font-weight:650}
+.ch.cta p{color:#C9E6E1}
+.ch.cta .btn{justify-self:start}
+.ch.blog{background:#03A94D;color:#FFFFFF}
+.ch.kakao{background:#FEE500;color:#191919;border:0;font-family:inherit;text-align:left;cursor:pointer}
+.ch b{font-size:1.2rem}
+.ch span{font-size:.95rem;opacity:.9}
+footer{padding-block:48px 130px;border-top:1px solid var(--line);font-size:.92rem;color:var(--ink-2)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 40px}
+footer b{color:var(--ink)}
+
+/* mobile quick bar */
+.qbar{display:none}
+@media (max-width:900px){
+  .qbar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;position:fixed;left:0;right:0;bottom:0;z-index:35;background:var(--card);border-top:1px solid var(--line);box-shadow:0 -10px 30px -20px rgba(0,0,0,.35);
+    padding:8px max(8px,env(safe-area-inset-right,0px)) calc(8px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px))}
+  .qbar a,.qbar button{appearance:none;border:0;background:transparent;font-family:inherit;color:var(--ink);display:grid;justify-items:center;gap:3px;padding:6px 2px;border-radius:12px;font-size:.82rem;font-weight:650;text-decoration:none;cursor:pointer}
+  .qbar svg{width:24px;height:24px}
+  .qbar .call{background:var(--coral);color:var(--coral-ink)}
+}
+
+/* route sheet */
+dialog.sheet{border:0;border-radius:24px;padding:24px;max-width:420px;width:calc(100% - 32px);background:var(--card);color:var(--ink);box-shadow:var(--shadow)}
+dialog.sheet::backdrop{background:rgba(8,30,28,.45)}
+.sheet h3{margin-bottom:6px}
+.sheet .grid{display:grid;gap:10px;margin-top:16px}
+.sheet .btn{width:100%;min-height:56px}
+.sheet .close{margin-top:10px;background:transparent;border:0;color:var(--ink-2);width:100%;font-family:inherit;font-size:1rem;padding:10px;cursor:pointer}
+
+@media (max-width:980px){
+  .hero-grid,.head,.explore,.doc,.price-grid,.visit,.rv-top{grid-template-columns:minmax(0,1fr)}
+  .quick{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stage{top:72px;height:44vh;min-height:300px;z-index:5}
+  .step{min-height:62vh;padding:12px 0}
+  .channels{grid-template-columns:minmax(0,1fr)}
+  .stage-hero{max-width:520px;margin:0 auto;width:100%}
+}
+@media (max-width:640px){
+  section.sec{padding-block:72px}
+  .hero{padding-block:32px 28px}
+  .doc-card{grid-template-columns:minmax(0,1fr)}
+  .rv{grid-template-columns:minmax(0,1fr)}
+  .cbct .scan{grid-template-columns:minmax(0,1fr)}
+  .gallery{grid-template-columns:minmax(0,1fr)}
+  .cbct-in{grid-template-columns:minmax(0,1fr)}
+  .cbct .shot{min-height:0;aspect-ratio:4/3}
+  .cbct .shot img{object-position:50% 35%}
+  .flow{grid-template-columns:minmax(0,1fr)}
+  .step-card{padding:24px 20px}
+  .panel{padding:24px 18px}
+  .day,.axis{grid-template-columns:3.4em minmax(0,1fr) 7.4em;gap:8px;padding-inline:6px}
+  .f1{top:4%}.f2{bottom:9%}
+  .float{padding:9px 12px;font-size:.84rem}
+  .float .ic{width:30px;height:30px}
+  .mat button{font-size:.85rem}
+  .stage{top:64px;height:50vh}
+  .stage .label b{font-size:1.05rem;padding:5px 10px}
+  .stage .label span{display:none}
+  .mat{left:10px;right:10px;bottom:10px;padding:4px}
+  .mat button{padding:7px 2px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="운정퍼스트치과의원 처음으로">
+      <span class="mark"><img src="images/logo-mark.jpg" alt="" onerror="this.parentNode.classList.add('nomark');this.remove()"></span>
+      <span><b>운정퍼스트치과</b><small>파주 운정 초롱꽃마을</small></span>
+    </a>
+    <nav class="nav" aria-label="주 메뉴">
+      <a href="#explore">진료 안내</a><a href="#doctor">의료진·장비</a><a href="#price">진료비</a><a href="#reviews">후기</a><a href="#visit">오시는 길</a>
+    </nav>
+    <span class="status" id="statusTop"><i></i><span class="st">진료시간 확인 중</span><span class="det"></span></span>
+    <a class="btn coral call-top num" href="tel:0315262233"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>031-526-2233</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <div class="pills"><span class="pill">통합치의학과 전문의</span><span class="pill">콘빔CT 정밀 진단</span><span class="pill">화요일 밤 8시까지</span></div>
+          <h1>꼭 필요한 치료만,<br><em>알기 쉽게</em> 설명합니다</h1>
+          <p class="lede">운정퍼스트치과는 잇몸과 치아 상태를 눈높이에 맞춰 보여 드리고, 지금 필요한 치료만 함께 정합니다. 초롱꽃마을 13단지 정문 앞, 운정퍼스트타워 3층입니다.</p>
+          <div class="cta">
+            <a class="btn coral num" href="tel:0315262233"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>전화 예약 031-526-2233</a>
+            <a class="btn" href="#explore">3D로 진료 미리 보기</a>
+          </div>
+        </div>
+        <div class="stage-hero" id="heroStage">
+          <div class="halo" aria-hidden="true"></div>
+          <canvas id="hero3d" aria-label="드래그해서 돌려 볼 수 있는 3D 치아 모형" role="img"></canvas>
+          <svg class="fallback" viewBox="0 0 200 220" aria-hidden="true"><path d="M52 30c18-8 32 2 48 2s30-10 48-2c22 10 26 40 17 68-7 22-11 40-14 62-3 16-21 18-26 3l-12-38c-4-13-22-13-26 0l-12 38c-5 15-23 13-26-3-3-22-7-40-14-62C26 70 30 40 52 30z" fill="var(--card)" stroke="var(--teal)" stroke-width="3"/></svg>
+          <div class="float f1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></span><span><b>콘빔CT</b>뼈 두께·신경 위치 확인</span></div>
+          <div class="float f2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><span><b class="num">화요일 20:00까지</b>퇴근 후 진료</span></div>
+          <div class="drag-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg>옆으로 밀어서 돌려 보세요</div>
+        </div>
+      </div>
+
+      <div class="quick">
+        <a class="q" href="#visit"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><b id="qToday">오늘 진료시간</b><span id="qTodaySub">진료시간표 보기</span></span></a>
+        <a class="q" href="#visit"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><span><b>화요일 야간진료</b><span class="num">09:00 ~ 20:00</span></span></a>
+        <a class="q" href="#parking"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg></span><span><b>주차 안내</b><span>제2주차장 1시간 무료</span></span></a>
+        <button class="q" type="button" data-route style="font:inherit;color:inherit;text-align:left;cursor:pointer"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9.5" r="2.6"/></svg></span><span><b>길찾기</b><span>GTX-A 운정중앙역 2번 출구</span></span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="explore">
+    <div class="wrap">
+      <div class="head">
+        <div><span class="tag">3D 진료 안내</span><h2>어떤 치료를 받게 될지,<br>먼저 눈으로 확인하세요</h2></div>
+        <p>아래로 내리면 왼쪽 3D 모형이 진료마다 바뀌어요. 모형은 손가락이나 마우스로 옆으로 밀어서 돌려 볼 수 있어요.</p>
+      </div>
+      <div class="explore">
+        <div class="stage" id="exploreStage">
+          <canvas id="explore3d" aria-label="진료별 3D 치아 모형" role="img"></canvas>
+          <svg class="fallback" viewBox="0 0 200 220" aria-hidden="true"><path d="M52 30c18-8 32 2 48 2s30-10 48-2c22 10 26 40 17 68-7 22-11 40-14 62-3 16-21 18-26 3l-12-38c-4-13-22-13-26 0l-12 38c-5 15-23 13-26-3-3-22-7-40-14-62C26 70 30 40 52 30z" fill="var(--card)" stroke="var(--teal)" stroke-width="3"/></svg>
+          <div class="label"><b id="stageTitle">임플란트</b><span id="stageHint">3D 모형 · 실제 치료 사진 아님</span></div>
+          <div class="mat" id="mat" role="group" aria-label="크라운 재료 비교" hidden>
+            <button type="button" data-mat="gold" aria-pressed="false">골드<small class="num">70만원</small></button>
+            <button type="button" data-mat="pfm" aria-pressed="false">PFM<small class="num">50만원</small></button>
+            <button type="button" data-mat="ceramic" aria-pressed="false">올세라믹<small class="num">60만원</small></button>
+            <button type="button" data-mat="zirconia" aria-pressed="true">지르코니아<small class="num">50만원</small></button>
+          </div>
+        </div>
+        <div class="steps">
+          <article class="step" data-mode="implant">
+            <div class="step-card">
+              <span class="tag" style="margin:0">임플란트</span>
+              <h3>콘빔CT로 먼저 보고, 계획대로 심습니다</h3>
+              <p>콘빔CT로 잇몸뼈의 두께와 신경관 위치를 입체로 확인한 뒤, 픽스처(인공 치아뿌리)를 심고 지르코니아 크라운을 연결합니다. 회복 기간과 불편감은 사람마다 달라서 상담 때 자세히 알려 드려요.</p>
+              <ol class="flow"><li>콘빔CT 정밀 진단</li><li>픽스처 식립</li><li>지르코니아 크라운 연결</li></ol>
+              <div class="price-chip num"><span>지르코니아 임플란트 1치 (1차 수술 포함)</span><b>790,000원</b></div>
+            </div>
+          </article>
+          <article class="step" data-mode="resin">
+            <div class="step-card">
+              <span class="tag" style="margin:0">광중합형 복합레진</span>
+              <h3>썩은 부분만 덜어내고 치아색으로 채웁니다</h3>
+              <p>충치가 생긴 면의 크기에 맞춰 치아와 비슷한 색의 레진으로 모양을 다시 만듭니다. 3D 모형에서 갈색 부분이 충치, 민트색으로 바뀌는 부분이 레진으로 채워지는 자리예요.</p>
+              <ol class="flow"><li>충치 범위 확인</li><li>썩은 부분 제거</li><li>레진 충전·빛으로 굳히기</li></ol>
+              <div class="price-chip num"><span>1면</span><b>100,000원</b><span>2면·3면 이상</span><b>200,000원</b><span>치경부(마모)</span><b>80,000원</b></div>
+            </div>
+          </article>
+          <article class="step" data-mode="crown">
+            <div class="step-card">
+              <span class="tag" style="margin:0">보철 치료 · 크라운</span>
+              <h3>재료마다 질감과 비용을 비교해 보세요</h3>
+              <p>3D 모형 아래 버튼을 누르면 골드, PFM, 올세라믹, 지르코니아 크라운이 실제 재료의 느낌대로 바뀌어요. 씹는 힘, 보이는 위치, 비용을 함께 보고 고르시면 됩니다.</p>
+              <ol class="flow"><li>치아 다듬기</li><li>본뜨기·재료 선택</li><li>크라운 씌우기</li></ol>
+              <div class="price-chip num"><span>골드</span><b>700,000원</b><span>올세라믹</span><b>600,000원</b><span>PFM·지르코니아</span><b>500,000원</b></div>
+            </div>
+          </article>
+          <article class="step" data-mode="scaling">
+            <div class="step-card">
+              <span class="tag" style="margin:0">잇몸 치료 · 스케일링</span>
+              <h3>잇몸 염증의 원인부터 부드럽게 걷어냅니다</h3>
+              <p>잇몸에서 피가 나거나 시린 증상은 잇몸선에 쌓인 치석이 원인인 경우가 많아요. 초음파 기구로 치석을 떼어 내고, 집에서 할 수 있는 칫솔질과 치실 사용법까지 알려 드립니다.</p>
+              <ol class="flow"><li>잇몸 상태·염증 원인 설명</li><li>초음파 스케일링</li><li>집에서 하는 관리법 안내</li></ol>
+              <div class="price-chip num"><span>비급여 전악 스케일링</span><b>60,000원</b><span>건강보험 적용 시 연 1회 본인부담 별도</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec wash" id="doctor">
+    <div class="wrap">
+      <div class="head">
+        <div><span class="tag">의료진 · 장비</span><h2>대표원장 한 명이<br>처음부터 끝까지 봅니다</h2></div>
+        <p>2022년 운정에 문을 연 뒤, 과잉진료 없이 필요한 만큼만 권하는 진료를 지켜 왔습니다.</p>
+      </div>
+      <div class="doc">
+        <div class="doc-card">
+          <div class="photo"><img src="images/doctor.jpg" alt="운정퍼스트치과 대표원장" onerror="this.remove()"><span>원장님 사진 자리 · doctor.jpg</span></div>
+          <div class="doc-body">
+            <span class="badge">통합치의학과 전문의</span>
+            <h3>대표원장</h3>
+            <ul class="checks">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>지금 잇몸과 치아 상태를 눈높이에 맞춰 설명</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>꼭 필요한 치료만 제안하는 정직한 진료</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>대표원장 1인이 상담부터 치료까지 전담</li>
+            </ul>
+          </div>
+        </div>
+        <div class="cbct">
+          <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="3 5"/><circle cx="50" cy="50" r="26" fill="none" stroke="#fff" stroke-width="1.5"/></svg>
+          <span class="badge" style="background:#FFFFFF;color:#0E4743">콘빔CT 1대 보유</span>
+          <div class="cbct-in"><div class="txt">
+          <h3>입체로 보고 안전하게</h3>
+          <p>일반 엑스레이로는 납작하게 보이는 부분을 콘빔CT는 3차원으로 보여 줍니다. 치료 전에 이런 것들을 확인해요.</p></div>
+          <div class="shot"><img src="images/cbct.jpg" alt="운정퍼스트치과 원내 콘빔CT 장비" onerror="this.parentNode.remove()"></div></div>
+          <div class="scan">
+            <div><b>잇몸뼈 두께</b><span>임플란트를 심을 수 있는지</span></div>
+            <div><b>신경관 위치</b><span>신경을 피해 안전한 깊이로</span></div>
+            <div><b>숨은 충치</b><span>겉에서 안 보이는 우식 부위</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="gallery">
+        <figure class="photo"><img src="images/lobby.jpg" alt="운정퍼스트치과 접수 데스크와 대기 공간" onerror="this.remove()"><span>대기실 사진 자리 · lobby.jpg</span><figcaption>넓고 밝은 대기 공간</figcaption></figure>
+        <figure class="photo"><img src="images/consult.jpg" alt="원장이 모니터로 엑스레이를 보여 주며 상담하는 모습" onerror="this.remove()"><span>상담 사진 자리 · consult.jpg</span><figcaption>화면을 함께 보며 하는 상담</figcaption></figure>
+        <figure class="photo"><img src="images/room.jpg" alt="운정퍼스트치과 진료실" onerror="this.remove()"><span>진료실 사진 자리 · room.jpg</span><figcaption>깨끗하게 정돈된 진료실</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="price">
+    <div class="wrap">
+      <div class="head">
+        <div><span class="tag">진료비 안내</span><h2>비급여 진료비를<br>미리 공개합니다</h2></div>
+        <p>건강보험심사평가원에 알린 비급여 진료비 기준입니다. 구강 상태와 추가 처치에 따라 달라질 수 있어 정확한 비용은 상담 때 안내해 드려요.</p>
+      </div>
+      <div class="price-grid">
+        <div class="table-box">
+          <div class="table-scroll">
+            <table class="num">
+              <caption>비급여 진료비</caption>
+              <thead><tr><th scope="col">진료</th><th scope="col">세부 항목</th><th scope="col" class="won">비용</th></tr></thead>
+              <tbody>
+                <tr class="grp"><th scope="row" rowspan="5">복합레진</th><td>우식 1면 (레진충전)</td><td class="won">100,000원</td></tr>
+                <tr><td>우식 2면 (인접면 레진)</td><td class="won">200,000원</td></tr>
+                <tr><td>우식 3면 이상</td><td class="won">200,000원</td></tr>
+                <tr><td>마모 (치경부 레진)</td><td class="won">80,000원</td></tr>
+                <tr><td>파절 등 (레진코어)</td><td class="won">100,000원</td></tr>
+                <tr class="grp"><th scope="row">스케일링</th><td>비급여 전악 (치석제거)</td><td class="won">60,000원</td></tr>
+                <tr class="grp"><th scope="row">임플란트</th><td>지르코니아 (1치당, 1차 수술 포함)</td><td class="won">790,000원</td></tr>
+                <tr class="grp"><th scope="row" rowspan="4">크라운</th><td>골드 크라운</td><td class="won">700,000원</td></tr>
+                <tr><td>PFM 크라운</td><td class="won">500,000원</td></tr>
+                <tr><td>올세라믹 크라운</td><td class="won">600,000원</td></tr>
+                <tr><td>지르코니아 크라운</td><td class="won">500,000원</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="side">
+          <div class="mini">
+            <h3>제증명 수수료</h3>
+            <dl class="num">
+              <div><dt>일반 진단서</dt><dd>10,000원</dd></div>
+              <div><dt>상해진단서 (3주 미만)</dt><dd>100,000원</dd></div>
+              <div><dt>진료 확인서</dt><dd>3,000원</dd></div>
+            </dl>
+          </div>
+          <div class="mini">
+            <h3>건강보험 진료</h3>
+            <p class="num">건강보험이 적용되는 기본 진료비는 5,600원입니다 (6~64세 기준). 함께 받는 처치에 따라 달라질 수 있어요.</p>
+          </div>
+          <div class="mini">
+            <h3>결제 수단</h3>
+            <p style="margin-bottom:12px">파주페이 가맹점이라 현금영수증을 따로 요청하지 않아도 30% 소득공제를 받을 수 있어요.</p>
+            <ul class="pay"><li>경기지역화폐 (파주페이)</li><li>제로페이</li><li>카카오페이</li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec wash" id="reviews">
+    <div class="wrap">
+      <div class="rv-top">
+        <div>
+          <div class="score num"><strong>4.8</strong><span>/ 5.0</span></div>
+          <div class="stars" id="bigStars" aria-hidden="true"></div>
+        </div>
+        <div>
+          <span class="tag">방문 인증 후기</span>
+          <h2>후기에서 가장 많이 나온 말</h2>
+          <ul class="kw"><li>친절한 의료진</li><li>꼼꼼한 진료</li><li>쉬운 설명</li><li>과잉진료 없음</li><li>잇몸 관리 안내</li><li>깨끗한 시설</li></ul>
+          <p class="muted" style="margin-top:12px">캐시닥 등 방문 인증 후기 33건 기준</p>
+        </div>
+      </div>
+      <div class="rv">
+        <figure><header><b>친절한 의료진</b><span class="stars" data-stars aria-label="별점 5점"></span></header>
+          <blockquote>"선생님들과 간호사분들이 항상 밝게 웃으시고 친절하게 안심시켜 주셔서 치과 치료의 긴장감이 크게 줄어듭니다."</blockquote><figcaption>방문 인증 후기</figcaption></figure>
+        <figure><header><b>꼼꼼한 진료</b><span class="stars" data-stars aria-label="별점 5점"></span></header>
+          <blockquote>"원장님이 잇몸 상태와 염증 원인을 세심하게 봐주시고 스케일링도 매우 부드럽고 꼼꼼하게 진행해 주십니다."</blockquote><figcaption>방문 인증 후기</figcaption></figure>
+        <figure><header><b>과잉진료 없음 · 쉬운 설명</b><span class="stars" data-stars aria-label="별점 5점"></span></header>
+          <blockquote>"과잉진료 없이 꼭 필요한 진료만 안내하고, 환자가 알아듣기 쉽게 친절히 설명해 주셔서 믿음이 갑니다."</blockquote><figcaption>방문 인증 후기</figcaption></figure>
+        <figure><header><b>깨끗한 시설</b><span class="stars" data-stars aria-label="별점 5점"></span></header>
+          <blockquote>"병원 내부 인테리어와 진료 시설이 매우 깨끗하여 쾌적하고 마음 편하게 상담받을 수 있습니다."</blockquote><figcaption>방문 인증 후기</figcaption></figure>
+      </div>
+      <p class="fine">후기는 개인의 경험이며, 치료 결과는 사람마다 다를 수 있습니다.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="visit">
+    <div class="wrap">
+      <div class="head">
+        <div><span class="tag">진료시간 · 오시는 길</span><h2>화요일은 밤 8시까지,<br>토요일은 오전 진료</h2></div>
+        <p class="num">진료 일정은 병원 사정에 따라 바뀔 수 있어요. 오시기 전에 031-526-2233으로 꼭 확인해 주세요.</p>
+      </div>
+      <div class="visit">
+        <div class="panel">
+          <h3>진료시간</h3>
+          <div class="week num" id="week"></div>
+          <div class="axis num" aria-hidden="true"><span></span><div><span style="left:0;transform:none">9시</span><span style="left:45.45%">14시</span><span style="left:81.8%">18시</span><span style="left:100%;transform:translateX(-100%)">20시</span></div><span></span></div>
+          <div class="legend"><span><i style="background:var(--teal)"></i>진료</span><span><i style="background:var(--card);border:1px solid var(--line)"></i>점심 12:30~14:00</span><span><i style="background:var(--coral)"></i>화요일 야간 (저녁 휴게 17:30~18:00)</span></div>
+          <p class="notice"><b>토요일</b>은 점심시간 없이 09:00~13:00 이어서 진료해요.</p>
+          <p class="holi">일요일과 법정 공휴일(신정, 설날, 삼일절, 어린이날, 석가탄신일, 현충일, 광복절, 추석, 개천절, 한글날, 크리스마스)은 쉽니다.</p>
+        </div>
+        <div class="panel" id="loc">
+          <h3>오시는 길</h3>
+          <p class="addr">경기도 파주시 초롱꽃로 133-3, 301~302호 <button class="copy" type="button" data-copy="경기도 파주시 초롱꽃로 133-3, 301~302호">복사</button></p>
+          <p class="landmark">운정퍼스트타워 3층 · 초롱꽃마을 13단지 디에트르더퍼스트 정문 앞, 배스킨라빈스 건물 (장칼리 산부인과 바로 옆)</p>
+          <figure class="photo entr"><img src="images/reception.jpg" alt="운정퍼스트치과 3층 접수 데스크와 실내 정원" onerror="this.remove()"><span>접수 사진 자리 · reception.jpg</span><figcaption>3층 접수 데스크 옆 실내 정원</figcaption></figure>
+          <div class="map" aria-hidden="true">
+            <svg viewBox="0 0 400 220">
+              <rect width="400" height="220" fill="var(--wash)"/>
+              <rect x="20" y="24" width="150" height="88" rx="12" fill="var(--wash-2)"/>
+              <text x="95" y="72" text-anchor="middle" font-size="12" fill="var(--ink-2)" font-family="inherit">초롱꽃마을 13단지</text>
+              <path d="M0 132 H400" stroke="var(--card)" stroke-width="20"/>
+              <path d="M196 0 V220" stroke="var(--card)" stroke-width="14"/>
+              <text x="300" y="150" font-size="11" fill="var(--ink-2)" font-family="inherit">초롱꽃로</text>
+              <rect x="210" y="40" width="110" height="74" rx="12" fill="var(--teal)"/>
+              <text x="265" y="72" text-anchor="middle" font-size="13" font-weight="700" fill="var(--teal-ink)" font-family="inherit">운정퍼스트타워</text>
+              <text x="265" y="92" text-anchor="middle" font-size="11" fill="var(--teal-ink)" font-family="inherit">3층 치과 · 1층 약국</text>
+              <path d="M150 112 L150 132" stroke="var(--teal)" stroke-width="3" stroke-dasharray="3 4"/>
+              <rect x="112" y="104" width="76" height="20" rx="10" fill="var(--card)" stroke="var(--line)"/>
+              <text x="150" y="118" text-anchor="middle" font-size="10" fill="var(--ink)" font-family="inherit">13단지 정문</text>
+              <rect x="40" y="160" width="130" height="40" rx="10" fill="var(--card)" stroke="var(--line)"/>
+              <text x="105" y="185" text-anchor="middle" font-size="11" fill="var(--ink)" font-family="inherit">P2 아르젠라스퀘어 2차</text>
+              <rect x="240" y="168" width="140" height="32" rx="16" fill="var(--card)" stroke="var(--line)"/>
+              <text x="310" y="188" text-anchor="middle" font-size="11" fill="var(--ink)" font-family="inherit">GTX-A 운정중앙역 912m</text>
+            </svg>
+          </div>
+          <div class="maplinks">
+            <a class="btn naver" href="https://map.naver.com/p/search/%EC%9A%B4%EC%A0%95%ED%8D%BC%EC%8A%A4%ED%8A%B8%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90" target="_blank" rel="noopener">네이버 지도</a>
+            <a class="btn kakao" href="https://map.kakao.com/?q=%EC%9A%B4%EC%A0%95%ED%8D%BC%EC%8A%A4%ED%8A%B8%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90" target="_blank" rel="noopener">카카오맵</a>
+          </div>
+
+          <p class="sub-h" id="parking">주차</p>
+          <ol class="park">
+            <li><span><b>본 건물 지하 주차장</b><span>운정퍼스트타워 (배스킨라빈스 건물) 지하</span></span></li>
+            <li><span><b>제2주차장 · 1시간 무료</b><span>초롱꽃로 117-10 아르젠라스퀘어 2차 (본 건물이 붐빌 때)</span></span></li>
+            <li><span><b>진료 후 데스크에서 차량번호 등록</b><span>등록해야 무료 주차가 적용돼요</span></span></li>
+          </ol>
+
+          <p class="sub-h">대중교통</p>
+          <ul class="rows num">
+            <li>GTX-A 운정중앙역 2번 출구<span>약 912m</span></li>
+            <li>경의중앙선 야당역<span>약 3.8km</span></li>
+          </ul>
+
+          <p class="sub-h">가까운 약국</p>
+          <ul class="rows num">
+            <li>동원약국 (같은 건물 1층 105호)<span>3m</span></li>
+            <li>킹콩약국 (스타타워 B동 110호)<span>108m</span></li>
+            <li>셀메드오늘약국 (반석프라자 109·110호)<span>148m</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="channels">
+        <div class="ch cta">
+          <div><h3>궁금한 점은 전화로 편하게 물어보세요</h3><p>진료 가능 시간, 주차, 비용까지 안내해 드려요.</p></div>
+          <a class="btn coral num" href="tel:0315262233">031-526-2233 전화하기</a>
+        </div>
+        <a class="ch blog" href="https://blog.naver.com/ujdentalclinic" target="_blank" rel="noopener"><b>네이버 블로그</b><span>원내 소식과 치료 이야기 보러 가기</span></a>
+        <a class="ch kakao" href="https://pf.kakao.com/_dgYxjxj/chat" target="_blank" rel="noopener"><b>카카오톡 1:1 상담</b><span>채널을 추가하면 휴진 안내 같은 소식도 받아 볼 수 있어요</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>운정퍼스트치과의원</b><br>경기도 파주시 초롱꽃로 133-3, 운정퍼스트타워 301~302호 (동패동)<br><span class="num">대표전화 031-526-2233</span></div>
+    <div>통합치의학과 전문의 대표원장<br>경기지역화폐(파주페이) · 제로페이 · 카카오페이 결제 가능</div>
+  </div>
+</footer>
+
+<nav class="qbar" aria-label="빠른 메뉴">
+  <a class="call" href="tel:0315262233"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>전화</a>
+  <a href="https://pf.kakao.com/_dgYxjxj/chat" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4C7 4 3 7.1 3 11c0 2.5 1.7 4.7 4.2 5.9L6.5 20l3.7-2.3c.6.1 1.2.1 1.8.1 5 0 9-3.1 9-7s-4-6.8-9-6.8z"/></svg>카톡 상담</a>
+  <button type="button" data-route><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9.5" r="2.6"/></svg>길찾기</button>
+  <a href="#visit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span id="qbarTime">진료시간</span></a>
+</nav>
+
+<dialog class="sheet" id="route">
+  <h3>어떤 앱으로 길을 찾을까요?</h3>
+  <p class="muted">경기도 파주시 초롱꽃로 133-3 운정퍼스트타워 3층</p>
+  <div class="grid">
+    <a class="btn" style="background:#03A94D;color:#fff;border:0" href="https://map.naver.com/p/search/%EC%9A%B4%EC%A0%95%ED%8D%BC%EC%8A%A4%ED%8A%B8%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90" target="_blank" rel="noopener">네이버 지도</a>
+    <a class="btn" style="background:#FEE500;color:#191919;border:0" href="https://map.kakao.com/?q=%EC%9A%B4%EC%A0%95%ED%8D%BC%EC%8A%A4%ED%8A%B8%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90" target="_blank" rel="noopener">카카오맵</a>
+    <button class="btn" type="button" data-copy="경기도 파주시 초롱꽃로 133-3">주소 복사 (카카오 T·내비에 붙여넣기)</button>
+  </div>
+  <button class="close" type="button" id="routeClose">닫기</button>
+</dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var STAR='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>';
+  document.querySelectorAll('[data-stars]').forEach(function(e){e.innerHTML=STAR.repeat(5)});
+  document.getElementById('bigStars').innerHTML=STAR.repeat(5);
+
+  /* ---------- hours & live status ---------- */
+  var days=[
+    ['월',540,1080,[[750,840]]],['화',540,1200,[[750,840],[1050,1080]],'night'],['수',540,1080,[[750,840]]],
+    ['목',540,1080,[[750,840]]],['금',540,1080,[[750,840]]],['토',540,780,[]],['일·공휴일',0,0,[],'off']];
+  var S=540,E=1200;
+  function hm(m){return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0')}
+  function seoul(){try{var p={};new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Seoul',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+    return{d:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(p.weekday),m:(+p.hour%24)*60+(+p.minute)}}catch(e){var n=new Date();return{d:(n.getDay()+6)%7,m:n.getHours()*60+n.getMinutes()}}}
+  var now=seoul(),week=document.getElementById('week');
+  days.forEach(function(x,i){
+    var r=document.createElement('div');r.className='day'+(x[4]?' '+x[4]:'')+(i===now.d?' is-today':'');
+    var bar='';if(x[1]){bar='<i style="left:'+((x[1]-S)/(E-S)*100)+'%;width:'+((x[2]-x[1])/(E-S)*100)+'%"></i>';
+      x[3].forEach(function(b){bar+='<span class="brk" style="left:'+((b[0]-S)/(E-S)*100)+'%;width:'+((b[1]-b[0])/(E-S)*100)+'%"></span>'})}
+    var t=x[1]?hm(x[1])+' ~ '+hm(x[2]):'휴진';
+    var sub=x[1]?(x[3].length?'점심 12:30~14:00':'점심시간 없음'):'';
+    r.innerHTML='<span class="d">'+x[0]+(i===now.d?'<small>오늘</small>':'')+'</span><div class="bar">'+bar+'</div><span class="t">'+t+(sub?'<small>'+sub+'</small>':'')+'</span>';
+    week.appendChild(r);
+  });
+  var td=days[Math.min(now.d,6)],state,detail;
+  function inBreak(){for(var k=0;k<td[3].length;k++){if(now.m>=td[3][k][0]&&now.m<td[3][k][1])return td[3][k]}return null}
+  function nextOpen(){for(var k=1;k<=7;k++){var n=days[(now.d+k)%7];if(n[1])return(k===1?'내일 ':['월','화','수','목','금','토','일'][(now.d+k)%7]+'요일 ')+hm(n[1])+'부터'}return''}
+  var open=false;
+  if(!td[1]){state='오늘 휴진';detail=nextOpen()}
+  else if(now.m<td[1]){state='곧 진료 시작';detail='오늘 '+hm(td[1])+'부터'}
+  else if(now.m>=td[2]){state='오늘 진료 마감';detail=nextOpen()}
+  else{var b=inBreak();if(b){state=b[0]===750?'점심시간':'저녁 휴게시간';detail=hm(b[1])+'부터 다시 진료'}
+    else{open=true;state=(td[4]==='night'&&now.m>=1080)?'야간진료 중':'지금 진료 중';detail=hm(td[2])+'까지'}}
+  var st=document.getElementById('statusTop');st.classList.toggle('open',open);st.querySelector('.st').textContent=state;st.querySelector('.det').textContent='· '+detail;
+  document.getElementById('qToday').textContent=state;document.getElementById('qTodaySub').textContent=detail;
+  document.getElementById('qbarTime').textContent=open?'진료 중':'진료시간';
+
+  /* ---------- copy, route sheet, kakao ---------- */
+  function copyText(el,v){try{navigator.clipboard.writeText(v).then(function(){el.dataset.label=el.dataset.label||el.textContent;el.textContent='복사됨'},function(){el.textContent=v})}catch(e){el.textContent=v}}
+  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){copyText(b,b.dataset.copy)})});
+  var dlg=document.getElementById('route');
+  document.querySelectorAll('[data-route]').forEach(function(b){b.addEventListener('click',function(){if(dlg.showModal)dlg.showModal();else location.hash='loc'})});
+  document.getElementById('routeClose').addEventListener('click',function(){dlg.close()});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+
+  /* ---------- 3D ---------- */
+  if(!window.THREE){document.querySelectorAll('#heroStage,#exploreStage').forEach(function(s){s.classList.add('no-gl')});return}
+  var T=THREE;
+
+  function crownGeometry(){
+    var g=new T.SphereGeometry(1,96,64),p=g.attributes.position,v=new T.Vector3();
+    var cusps=[[.42,.36],[-.42,.36],[.42,-.36],[-.42,-.36],[0,.05]];
+    for(var i=0;i<p.count;i++){
+      v.fromBufferAttribute(p,i);var x=v.x,y=v.y,z=v.z,yy;
+      var k=y<0?0.80+0.20*Math.pow(1+y,0.7):1;
+      x*=k*1.06;z*=k*0.94;
+      if(y>0){var c=0;for(var j=0;j<cusps.length;j++){var dx=x-cusps[j][0],dz=z-cusps[j][1];c+=(j===4?-.6:1)*Math.exp(-(dx*dx+dz*dz)/0.07)}
+        var top=Math.pow(y,2.2);
+        yy=0.42*y+top*(0.02+0.17*c)-top*0.05*Math.exp(-(x*x)/0.012)-top*0.05*Math.exp(-(z*z)/0.012);}
+      else yy=0.62*y;
+      p.setXYZ(i,x,yy,z);
+    }
+    g.computeVertexNormals();return g;
+  }
+  var CROWN=crownGeometry();
+  function toothMat(){return new T.MeshPhysicalMaterial({color:0xF3ECDF,roughness:.26,metalness:0,clearcoat:1,clearcoatRoughness:.18,reflectivity:.5})}
+  function makeRoots(mat){
+    var g=new T.Group();
+    var trunk=new T.Mesh(new T.CylinderGeometry(.66,.52,.5,48),mat);trunk.position.y=-.72;trunk.scale.z=.88;g.add(trunk);
+    [-1,1].forEach(function(s){var r=new T.Mesh(new T.CylinderGeometry(.34,.07,1.55,32,6),mat);r.position.set(.34*s,-1.62,0);r.rotation.z=.09*s;r.scale.z=.85;g.add(r)});
+    return g;
+  }
+  function makeTooth(mat){var g=new T.Group();g.add(new T.Mesh(CROWN,mat));g.add(makeRoots(mat));return g}
+  function makeEnv(renderer){
+    var pm=new T.PMREMGenerator(renderer),s=new T.Scene();s.background=new T.Color(0x9DBDB8);
+    function pl(w,h,x,y,z,c,rx,ry){var m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:c,side:T.DoubleSide}));m.position.set(x,y,z);m.rotation.set(rx||0,ry||0,0);s.add(m)}
+    pl(8,3,0,6,0,0xF2F2F2,Math.PI/2);pl(3,5,-6,1,1,0xE6E6E6,0,Math.PI/2);pl(4,4,6,0,-1,0x9ED8D0,0,-Math.PI/2);pl(10,3,0,-5,0,0x5E9C96,Math.PI/2);pl(3,2,0,2,-6,0xFFF4E6);
+    var t=pm.fromScene(s,0.035).texture;pm.dispose();return t;
+  }
+  function setup(canvas){
+    var r;try{r=new T.WebGLRenderer({canvas:canvas,antialias:true,alpha:true})}catch(e){return null}
+    r.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+    r.outputEncoding=T.sRGBEncoding;r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=.92;
+    var sc=new T.Scene();sc.environment=makeEnv(r);
+    sc.add(new T.HemisphereLight(0xffffff,0x88bbb4,.55));
+    var d=new T.DirectionalLight(0xffffff,1.15);d.position.set(3,5,4);sc.add(d);
+    var d2=new T.DirectionalLight(0xbfeee8,.5);d2.position.set(-4,1,-3);sc.add(d2);
+    return{r:r,sc:sc};
+  }
+  function resize(ctx,cam,el){var w=el.clientWidth,h=el.clientHeight;if(!w||!h)return;ctx.r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}
+  function dragRotate(canvas,state){
+    var down=false,lx=0,ly=0,id=null;
+    canvas.addEventListener('pointerdown',function(e){down=true;lx=e.clientX;ly=e.clientY;id=e.pointerId;state.drag=true});
+    window.addEventListener('pointermove',function(e){if(!down||e.pointerId!==id)return;var dx=e.clientX-lx,dy=e.clientY-ly;lx=e.clientX;ly=e.clientY;
+      if(Math.abs(dx)>Math.abs(dy)||e.pointerType==='mouse'){state.ty+=dx*0.012;if(e.pointerType==='mouse')state.tx=Math.max(-.6,Math.min(.8,state.tx+dy*0.006))}});
+    function up(){down=false;state.drag=false;state.idleAt=performance.now()}
+    window.addEventListener('pointerup',up);window.addEventListener('pointercancel',up);
+    canvas.addEventListener('wheel',function(e){if(!e.ctrlKey&&!state.zoomable)return;e.preventDefault();state.zoom=Math.max(.75,Math.min(1.35,state.zoom-e.deltaY*0.001))},{passive:false});
+  }
+  function visible(el,cb){if(!('IntersectionObserver' in window)){cb(true);return}new IntersectionObserver(function(es){cb(es[0].isIntersecting)}).observe(el)}
+
+  /* hero */
+  (function(){
+    var el=document.getElementById('heroStage'),cv=document.getElementById('hero3d'),ctx=setup(cv);
+    if(!ctx){el.classList.add('no-gl');return}
+    var cam=new T.PerspectiveCamera(45,1,.1,100);
+    var st={ty:-.5,tx:.26,ry:-.5,rx:.26,drag:false,idleAt:0,zoom:1,zoomable:false};
+    var rig=new T.Group();ctx.sc.add(rig);
+    var tooth=makeTooth(toothMat());tooth.position.y=.55;rig.add(tooth);
+    var ring=new T.Mesh(new T.TorusGeometry(1.85,.018,12,160),new T.MeshBasicMaterial({color:0x2BA79E,transparent:true,opacity:.55}));ring.rotation.x=Math.PI/2.35;ring.position.y=-.2;ctx.sc.add(ring);
+    var dots=new T.Group();for(var i=0;i<14;i++){var m=new T.Mesh(new T.SphereGeometry(.035+.04*Math.random(),16,12),new T.MeshPhysicalMaterial({color:0x8FD9CF,roughness:.2,transmission:.3,transparent:true,opacity:.85}));var a=i/14*Math.PI*2;m.position.set(Math.cos(a)*(2+Math.random()*.5),(Math.random()-.5)*2.4,Math.sin(a)*(1.2+Math.random()*.6));dots.add(m)}ctx.sc.add(dots);
+    var on=true,t0=performance.now();
+    dragRotate(cv,st);
+    el.addEventListener('pointermove',function(e){if(st.drag||e.pointerType!=='mouse')return;var b=el.getBoundingClientRect();st.tx=.26+((e.clientY-b.top)/b.height-.5)*.4});
+    function frame(now){if(!on)return;requestAnimationFrame(frame);
+      var t=(now-t0)/1000;
+      if(!st.drag&&!reduce&&now-st.idleAt>1200)st.ty+=0.0045;
+      st.ry+=(st.ty-st.ry)*.08;st.rx+=(st.tx-st.rx)*.08;
+      rig.rotation.y=st.ry;rig.rotation.x=st.rx*.6;
+      tooth.position.y=.55+(reduce?0:Math.sin(t*1.2)*.06);
+      ring.rotation.z=t*.15;dots.rotation.y=-t*.08;
+      var dist=6.4;cam.position.set(0,dist*Math.sin(.26),dist*Math.cos(.26));cam.lookAt(0,-.15,0);
+      ctx.r.render(ctx.sc,cam)}
+    function go(){resize(ctx,cam,el);requestAnimationFrame(frame)}
+    window.addEventListener('resize',function(){resize(ctx,cam,el)});
+    visible(el,function(v){var was=on;on=v;if(v&&!was)go()});go();
+  })();
+
+  /* explorer */
+  (function(){
+    var el=document.getElementById('exploreStage'),cv=document.getElementById('explore3d'),ctx=setup(cv);
+    if(!ctx){el.classList.add('no-gl');return}
+    var cam=new T.PerspectiveCamera(40,1,.1,100);
+    var st={ty:.5,tx:0,ry:.5,rx:0,drag:false,idleAt:0,zoom:1,zoomable:false};
+    var rig=new T.Group();ctx.sc.add(rig);
+    var tm=toothMat();
+    // full tooth
+    var full=makeTooth(tm);rig.add(full);
+    // gum & bone
+    var gum=new T.Mesh(new T.BoxGeometry(2.7,.5,2.3,8,2,8),new T.MeshPhysicalMaterial({color:0xD9707F,roughness:.5,clearcoat:.4,transparent:true,opacity:.9}));gum.position.y=-.85;rig.add(gum);
+    var bone=new T.Mesh(new T.BoxGeometry(2.7,1.8,2.3),new T.MeshPhysicalMaterial({color:0xEADBB8,roughness:.8,transparent:true,opacity:.42,depthWrite:false}));bone.position.y=-2.0;rig.add(bone);
+    // implant fixture
+    var ti=new T.MeshStandardMaterial({color:0xB9C3C9,metalness:1,roughness:.28});
+    var fixture=new T.Group();
+    var core=new T.Mesh(new T.CylinderGeometry(.25,.16,1.5,32),ti);fixture.add(core);
+    for(var i=0;i<9;i++){var th=new T.Mesh(new T.TorusGeometry(.27-i*.011,.035,8,36),ti);th.rotation.x=Math.PI/2;th.position.y=.6-i*.15;fixture.add(th)}
+    var abut=new T.Mesh(new T.CylinderGeometry(.19,.25,.38,32),ti);abut.position.y=.94;fixture.add(abut);
+    rig.add(fixture);
+    // crown only (material switchable)
+    var mats={
+      zirconia:new T.MeshPhysicalMaterial({color:0xFCFCFA,roughness:.32,clearcoat:.6,clearcoatRoughness:.3}),
+      ceramic:new T.MeshPhysicalMaterial({color:0xF6F0E3,roughness:.12,clearcoat:1,clearcoatRoughness:.05,transmission:.15,transparent:true}),
+      pfm:new T.MeshPhysicalMaterial({color:0xF2EBDC,roughness:.22,clearcoat:.8,clearcoatRoughness:.15}),
+      gold:new T.MeshStandardMaterial({color:0xFFC54A,metalness:1,roughness:.2})
+    };
+    var crown=new T.Mesh(CROWN,mats.zirconia);rig.add(crown);
+    var pfmRim=new T.Mesh(new T.TorusGeometry(.8,.035,10,64),new T.MeshStandardMaterial({color:0x8F979C,metalness:1,roughness:.3}));pfmRim.rotation.x=Math.PI/2;pfmRim.position.y=-.6;pfmRim.scale.set(1.06,.94,1);crown.add(pfmRim);
+    // prepared stump for crown mode
+    var stump=new T.Group();var sp=new T.Mesh(new T.CylinderGeometry(.48,.66,.62,48),new T.MeshPhysicalMaterial({color:0xEFE6D2,roughness:.4}));sp.position.y=-.36;sp.scale.z=.88;stump.add(sp);stump.add(makeRoots(sp.material));rig.add(stump);
+    // resin cavity
+    var cav=new T.Mesh(new T.SphereGeometry(.2,32,16),new T.MeshStandardMaterial({color:0x6B4A2B,roughness:.7}));cav.scale.set(1.15,.35,1.15);cav.position.set(.3,.6,.22);rig.add(cav);
+    var hl=new T.Mesh(new T.RingGeometry(.24,.3,48),new T.MeshBasicMaterial({color:0x2BA79E,transparent:true,opacity:.0,side:T.DoubleSide}));hl.rotation.x=-Math.PI/2;hl.position.set(.3,.68,.22);rig.add(hl);
+    // tartar + wave
+    var tartar=new T.Group();var tmat=new T.MeshStandardMaterial({color:0xC9A443,roughness:.9,transparent:true});
+    for(var j=0;j<34;j++){var a=j/34*Math.PI*2,m=new T.Mesh(new T.SphereGeometry(.05+.04*Math.random(),10,8),tmat);m.position.set(Math.cos(a)*.84,-.56+Math.random()*.06,Math.sin(a)*.74);m.userData.a=a;tartar.add(m)}rig.add(tartar);
+    var wave=new T.Mesh(new T.TorusGeometry(.9,.02,8,80),new T.MeshBasicMaterial({color:0x2BA79E,transparent:true,opacity:0}));wave.rotation.x=Math.PI/2;wave.position.y=-.56;rig.add(wave);
+
+    var info={implant:['임플란트','3D 모형 · 실제 치료 사진 아님'],resin:['복합레진','갈색 = 충치, 민트색 = 레진'],crown:['크라운 재료 비교','아래에서 재료를 골라 보세요'],scaling:['스케일링','잇몸선의 치석이 떨어지는 모습']};
+    var mode='implant',t0=performance.now(),tilt=0,tiltT=0;
+    var matBox=document.getElementById('mat');
+    function setMode(m){if(m===mode)return;mode=m;t0=performance.now();document.getElementById('stageTitle').textContent=info[m][0];document.getElementById('stageHint').textContent=info[m][1];matBox.hidden=m!=='crown';
+      document.querySelectorAll('.step').forEach(function(s){s.classList.toggle('active',s.dataset.mode===m)})}
+    window.__setMode=setMode;
+    matBox.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){matBox.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});crown.material=mats[b.dataset.mat];pfmRim.visible=b.dataset.mat==='pfm';t0=performance.now()-2600})});
+    pfmRim.visible=false;
+    dragRotate(cv,st);
+    function ease(x){x=Math.max(0,Math.min(1,x));return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2}
+    var on=true;
+    function frame(now){if(!on)return;requestAnimationFrame(frame);
+      var t=(now-t0)/1000,loop=reduce?99:t%7;
+      if(!st.drag&&!reduce&&now-st.idleAt>1500)st.ty+=0.003;
+      st.ry+=(st.ty-st.ry)*.08;
+      full.visible=mode==='resin'||mode==='scaling';
+      gum.visible=mode==='implant'||mode==='scaling';gum.material.opacity=mode==='implant'?.55:.9;
+      bone.visible=fixture.visible=mode==='implant';
+      crown.visible=mode==='implant'||mode==='crown';
+      stump.visible=mode==='crown';
+      cav.visible=hl.visible=mode==='resin';
+      tartar.visible=wave.visible=mode==='scaling';
+      tiltT=mode==='resin'?.55:mode==='crown'?.18:0;tilt+=(tiltT-tilt)*.06;
+      rig.rotation.set(tilt,st.ry,0);
+      var lookY=-.8,dist=7.2;
+      if(mode==='implant'){
+        if(crown.material!==mats.zirconia){crown.material=mats.zirconia;pfmRim.visible=false}
+        var a=ease(loop/2.2),b=ease((loop-2.6)/1.4);
+        fixture.position.y=-1.85+(1-a)*2.6;fixture.rotation.y=(1-a)*12;
+        crown.position.y=.12+(1-b)*1.8;
+      }else if(mode==='crown'){
+        var mb=matBox.querySelector('[aria-pressed="true"]').dataset.mat;if(crown.material!==mats[mb]){crown.material=mats[mb];pfmRim.visible=mb==='pfm'}
+        var c=ease((loop-.4)/1.6);crown.position.y=.06+(1-c)*1.3;lookY=-.5;dist=6.2;
+      }else if(mode==='resin'){
+        var f=ease((loop-2)/2);cav.material.color.setRGB(.42+(.62-.42)*f,.29+(.86-.29)*f,.17+(.80-.17)*f);
+        hl.material.opacity=Math.sin(Math.min(1,loop/4)*Math.PI)*.9;hl.scale.setScalar(1+.25*Math.sin(loop*4));lookY=-.3;dist=5.8;
+      }else if(mode==='scaling'){
+        var w=(loop%2.3)/2.3;wave.scale.setScalar(1+w*.9);wave.material.opacity=(1-w)*.8;
+        var clean=ease((loop-2)/3.5);
+        tartar.children.forEach(function(m,ix){var k=Math.max(0,Math.min(1,clean*1.4-(ix%7)*.06));var a=m.userData.a;m.position.x=Math.cos(a)*(.84+k*.9);m.position.z=Math.sin(a)*(.74+k*.9);m.position.y=-.56-k*.4;m.scale.setScalar(1-k*.9)});
+        tmat.opacity=1-clean*.9;lookY=-.6;dist=6.6;
+      }
+      if(cam.aspect<1.05)dist*=1+(1.05-cam.aspect)*.9;
+      dist/=st.zoom;
+      cam.position.set(0,lookY+dist*Math.sin(.2),dist*Math.cos(.2));cam.lookAt(0,lookY,0);
+      ctx.r.render(ctx.sc,cam)}
+    function go(){resize(ctx,cam,el);requestAnimationFrame(frame)}
+    window.addEventListener('resize',function(){resize(ctx,cam,el)});
+    visible(el,function(v){var was=on;on=v;if(v&&!was)go()});go();
+
+    var steps=document.querySelectorAll('.step');
+    if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setMode(e.target.dataset.mode)})},{rootMargin:'-45% 0px -45% 0px'});steps.forEach(function(s){io.observe(s)})}
+    steps.forEach(function(s){s.addEventListener('click',function(){setMode(s.dataset.mode)})});
+    steps[0].classList.add('active');
+  })();
+})();
+</script>
+</body>
+</html>
