@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /drafts/
+
+Sitemap: https://kis4323-png.github.io/saea-hospital-website/sitemap.xml
