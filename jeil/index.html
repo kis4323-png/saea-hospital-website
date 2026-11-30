@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>제일마취통증의학과의원</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="서울 양천구 신정네거리역 2번 출구 앞, 2000년 개원한 제일마취통증의학과의원. 척추·관절·신경통증 비수술 통증 치료.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+/* Layout: left-aligned grid on warm beige paper (older patients: large type, high contrast, big buttons); one bold moment = the 0–10 pain-score scale in the hero; everything else quiet hairlines + generous air. */
+:root{
+  --paper:#F5EFE6; --surface:#FFFCF7; --tint:#EBE0D0;
+  --ink:#2B2019; --ink-2:#5E4F43; --line:#DCCFBE;
+  --accent:#7A4E2D; --accent-ink:#FFFFFF;
+  --warm:#C2492B;            /* only used at the painful end of the scale */
+  --ok:#2F7A4F; --closed:#8E8172;
+  --f-sans:"Pretendard Variable","Pretendard",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --step--1:1rem; --step-0:1.1875rem; --step-1:1.4rem; --step-2:1.8rem; --step-3:2.5rem; --step-4:clamp(2.4rem,5.4vw,4.6rem);
+  --wrap:1180px; --r:14px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#1B1612; --surface:#241D18; --tint:#30261F;
+  --ink:#F2EAE0; --ink-2:#C7B8A8; --line:#3D3229;
+  --accent:#D9A877; --accent-ink:#1B1612; --warm:#FF8A66; --ok:#7FD3A0; --closed:#8E8172; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#1B1612; --surface:#241D18; --tint:#30261F;
+  --ink:#F2EAE0; --ink-2:#C7B8A8; --line:#3D3229;
+  --accent:#D9A877; --accent-ink:#1B1612; --warm:#FF8A66; --ok:#7FD3A0; --closed:#8E8172; color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-sans);font-size:var(--step-0);line-height:1.75;letter-spacing:-.005em;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{margin:0;text-wrap:balance;letter-spacing:-.035em}
+h2{font-size:var(--step-3);font-weight:400;line-height:1.25}
+h2 b{font-weight:650}
+h3{font-size:var(--step-1);font-weight:600;letter-spacing:-.02em}
+p{margin:0}
+.lede{color:var(--ink-2);max-width:38em}
+.num{font-variant-numeric:tabular-nums}
+
+/* header */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--paper)}
+header.gnb{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.gnb .wrap{display:flex;align-items:center;gap:28px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.brand-mark{width:30px;height:30px;border-radius:50%;background:var(--accent);display:grid;place-items:center;color:var(--accent-ink);font-weight:700;font-size:15px}
+.brand-name{font-weight:650;font-size:1.02rem;letter-spacing:-.03em;line-height:1.15}
+.brand-name small{display:block;font-weight:400;font-size:.72rem;color:var(--ink-2);letter-spacing:0}
+nav.menu{display:flex;gap:22px;margin-left:auto}
+nav.menu a{text-decoration:none;font-size:1.02rem;font-weight:500;color:var(--ink-2);white-space:nowrap}
+nav.menu a:hover{color:var(--ink)}
+.call{flex:none;display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--paper);text-decoration:none;padding:11px 18px;border-radius:999px;font-weight:700;font-size:1rem}
+.call svg{width:15px;height:15px}
+@media (max-width:980px){
+  .gnb .wrap{flex-wrap:wrap;height:auto;padding-block:10px;gap:10px 16px}
+  nav.menu{order:3;width:100%;margin:0;overflow-x:auto;gap:18px;padding-bottom:4px;scrollbar-width:none}
+  nav.menu::-webkit-scrollbar{display:none}
+  .call{margin-left:auto}
+}
+
+/* hero */
+.hero{padding-block:72px 0}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:56px;align-items:end}
+.since{display:flex;align-items:baseline;gap:14px;color:var(--ink-2);font-size:.95rem;margin-bottom:28px}
+.since strong{font-size:var(--step-2);font-weight:400;color:var(--accent);letter-spacing:-.04em}
+.hero h1{font-size:var(--step-4);font-weight:350;line-height:1.14;letter-spacing:-.055em}
+.hero h1 b{font-weight:700}
+.hero .lede{margin-top:26px;font-size:1.08rem}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;min-height:54px;border-radius:999px;text-decoration:none;font-weight:700;font-size:1.06rem;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;font-family:inherit}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:hover{border-color:var(--ink)}
+.btn.primary:hover{filter:brightness(1.08);border-color:var(--accent)}
+.btn svg{width:17px;height:17px;flex:none}
+.photo{position:relative;border-radius:var(--r);overflow:hidden;background:
+  repeating-linear-gradient(135deg,transparent 0 14px,color-mix(in srgb,var(--line) 55%,transparent) 14px 15px),var(--tint);
+  aspect-ratio:4/5;max-width:100%;display:flex;align-items:flex-end}
+.photo span{margin:16px;font-size:.9rem;color:var(--ink-2);background:var(--surface);padding:6px 12px;border-radius:999px}
+.today{position:absolute;top:16px;left:16px;right:16px;background:var(--surface);border-radius:12px;padding:16px 18px;display:flex;gap:12px;align-items:center;font-size:1.02rem;box-shadow:0 10px 30px -18px rgba(60,40,20,.5)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--closed);flex:none}
+.today.open .dot{background:var(--ok);box-shadow:0 0 0 4px color-mix(in srgb,var(--ok) 22%,transparent)}
+.today b{font-weight:650}
+.today em{font-style:normal;color:var(--ink-2);margin-left:auto;white-space:nowrap}
+
+/* pain scale: the one bold moment */
+.scale{margin-top:64px;border-top:1px solid var(--line);padding-block:36px 80px}
+.scale-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;align-items:baseline;margin-bottom:22px}
+.scale-head h2{font-size:var(--step-2)}
+.scale-head p{color:var(--ink-2);font-size:.95rem}
+.nrs{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:6px}
+.nrs button{--h:0;appearance:none;border:0;cursor:pointer;font-family:inherit;color:var(--ink);background:var(--surface);
+  border-radius:10px;padding:18px 0 14px;display:flex;flex-direction:column;align-items:center;gap:10px;position:relative;transition:background .2s,color .2s,transform .2s}
+.nrs button .n{font-size:clamp(1.5rem,3.6vw,2.6rem);font-weight:400;line-height:1;letter-spacing:-.04em}
+.nrs button i{display:block;width:calc(20% + var(--h)*6%);height:4px;border-radius:4px;background:color-mix(in srgb,var(--warm) calc(var(--h)*10%),var(--accent))}
+.nrs button:hover{transform:translateY(-2px)}
+.nrs button[aria-pressed="true"]{background:color-mix(in srgb,var(--warm) calc(var(--h)*10%),var(--accent));color:#fff}
+.nrs button[aria-pressed="true"] i{background:#fff}
+.nrs-ends{display:flex;justify-content:space-between;color:var(--ink-2);font-size:.85rem;margin-top:10px}
+.nrs-out{margin-top:22px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px;align-items:center;background:var(--surface);border-radius:var(--r);padding:20px 24px}
+.nrs-out .big{font-size:var(--step-3);font-weight:400;letter-spacing:-.05em;line-height:1;min-width:2.2ch}
+.nrs-out p{color:var(--ink-2)} .nrs-out p b{color:var(--ink);font-weight:600}
+@media (max-width:640px){.nrs{grid-template-columns:repeat(6,minmax(0,1fr))}.nrs-out{grid-template-columns:1fr}.nrs-ends{display:none}}
+
+/* sections */
+section.block{padding-block:96px;border-top:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:24px 56px;margin-bottom:48px}
+.sec-head .kicker{color:var(--accent);font-weight:600;font-size:.92rem;margin-bottom:12px}
+.sec-head .lede{align-self:end}
+
+/* about facts */
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink)}
+.facts div{padding:22px 20px 6px 0;border-right:1px solid var(--line);padding-left:20px}
+.facts div:first-child{padding-left:0}.facts div:last-child{border-right:0}
+.facts dt{font-size:.9rem;color:var(--ink-2)}
+.facts dd{margin:6px 0 0;font-size:var(--step-2);font-weight:500;letter-spacing:-.04em;line-height:1.2}
+.facts dd small{font-size:.9rem;font-weight:500;letter-spacing:0;margin-left:2px}
+.values{margin-top:56px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.values h3{margin-bottom:8px}
+.values p{color:var(--ink-2);font-size:.98rem}
+@media (max-width:860px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(3){padding-left:0}.values{grid-template-columns:1fr;gap:28px}.sec-head{grid-template-columns:1fr}}
+
+/* doctor */
+.doc{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:56px;align-items:start}
+.doc .photo{aspect-ratio:3/4}
+.doc-name{display:flex;align-items:baseline;gap:12px;margin-bottom:6px}
+.doc-name h3{font-size:var(--step-2);font-weight:600;letter-spacing:-.04em}
+.doc-name span{color:var(--ink-2)}
+blockquote{margin:28px 0 36px;padding:0 0 0 22px;border-left:3px solid var(--accent);font-size:var(--step-1);font-weight:400;line-height:1.6;letter-spacing:-.025em}
+.proof{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.proof article{background:var(--surface);border-radius:var(--r);padding:24px}
+.proof .label{font-size:.88rem;color:var(--ink-2);margin-bottom:14px}
+.grade{display:flex;flex-direction:column;gap:10px}
+.grade div{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.grade div:last-child{border-bottom:0;padding-bottom:0}
+.grade b{display:inline-flex;align-items:baseline;gap:2px;color:var(--accent);font-weight:650;font-size:1.5rem;letter-spacing:-.04em}
+.grade b small{font-size:.85rem;font-weight:600}
+.stars{display:flex;align-items:baseline;gap:10px}
+.stars b{font-size:2.6rem;font-weight:400;letter-spacing:-.05em;line-height:1}
+.stars span{color:var(--ink-2);font-size:.92rem}
+.bar{height:6px;border-radius:6px;background:var(--line);margin:14px 0 16px;overflow:hidden}
+.bar i{display:block;height:100%;width:94%;background:var(--accent);border-radius:6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:.84rem;background:var(--tint);padding:4px 10px;border-radius:999px}
+.proof .note{font-size:.82rem;color:var(--ink-2);margin-top:14px}
+@media (max-width:860px){.doc{grid-template-columns:1fr}.doc .photo{aspect-ratio:4/3}.proof{grid-template-columns:1fr}}
+
+/* clinics: tabs */
+.clinics{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:start}
+.tablist{display:flex;flex-direction:column;border-top:1px solid var(--ink)}
+.tablist button{appearance:none;background:none;border:0;border-bottom:1px solid var(--line);text-align:left;font-family:inherit;color:var(--ink-2);
+  padding:22px 4px;font-size:var(--step-1);font-weight:500;letter-spacing:-.03em;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.tablist button small{font-size:.85rem;letter-spacing:0;color:var(--ink-2)}
+.tablist button[aria-selected="true"]{color:var(--ink);font-weight:650}
+.tablist button[aria-selected="true"]::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--accent);flex:none}
+.panel{background:var(--surface);border-radius:var(--r);padding:36px;min-height:100%}
+.panel h3{font-size:var(--step-2);font-weight:600;letter-spacing:-.04em;margin-bottom:10px}
+.panel>p{color:var(--ink-2);margin-bottom:28px}
+.panel dl{margin:0;display:grid;gap:0}
+.panel dl div{display:grid;grid-template-columns:7em minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.panel dt{color:var(--ink-2);font-size:1rem}
+.panel dd{margin:0}
+.panel .btn{margin-top:28px}
+.diseases{margin-top:56px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.diseases div{border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.diseases h3{font-size:1.02rem;margin-bottom:6px}
+.diseases p{color:var(--ink-2);font-size:.95rem}
+@media (max-width:860px){.clinics{grid-template-columns:1fr}.diseases{grid-template-columns:1fr}.panel{padding:24px}}
+
+/* equipment */
+.equip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.equip article{display:flex;flex-direction:column;gap:14px}
+.equip .photo{aspect-ratio:4/3}
+.equip h3 small{font-weight:400;color:var(--ink-2);font-size:.88rem;margin-left:6px;letter-spacing:0}
+.equip p{color:var(--ink-2);font-size:.97rem}
+@media (max-width:860px){.equip{grid-template-columns:1fr}}
+
+/* tables */
+.tbl{overflow-x:auto;border-top:1px solid var(--ink)}
+table{width:100%;border-collapse:collapse;min-width:560px}
+th,td{text-align:left;padding:18px 16px 18px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--ink-2);font-size:1rem}
+td.price{font-size:var(--step-1);font-weight:600;letter-spacing:-.03em;white-space:nowrap}
+td .sub{display:block;color:var(--ink-2);font-size:.88rem}
+.pill{display:inline-block;font-size:.92rem;padding:3px 10px;border-radius:999px;background:var(--tint);color:var(--ink);white-space:nowrap}
+.pill.out{background:transparent;border:1px solid var(--line);color:var(--ink-2)}
+.notes{margin-top:24px;display:grid;gap:8px;color:var(--ink-2);font-size:.95rem;padding:0;list-style:none}
+.notes li{padding-left:16px;position:relative}
+.notes li::before{content:"";position:absolute;left:0;top:.75em;width:6px;height:1px;background:var(--ink-2)}
+
+/* hours */
+.visit{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:start}
+.week{display:grid;gap:4px}
+.axis,.row{display:grid;grid-template-columns:5.5em minmax(0,1fr) 7.5em;gap:14px;align-items:center}
+.axis{font-size:.9rem;color:var(--ink-2);margin-bottom:4px}
+.axis .ticks{position:relative;height:1.2em}
+.axis .ticks span{position:absolute;transform:translateX(-50%)}
+.row{padding:12px 0;border-top:1px solid var(--line)}
+.row .d{font-weight:600}
+.row .t{font-size:1rem;color:var(--ink-2);text-align:right}
+.track{position:relative;height:16px;border-radius:12px;background:color-mix(in srgb,var(--line) 60%,transparent)}
+.track i{position:absolute;top:0;bottom:0;border-radius:12px;background:var(--accent)}
+.track i.lunch{background:var(--paper);border-radius:0}
+.track i.maybe{background:repeating-linear-gradient(90deg,var(--accent) 0 4px,transparent 4px 8px);opacity:.55}
+.row.closed .d,.row.closed .t{color:var(--closed)}
+.row.is-today{background:var(--tint);border-radius:10px;border-top-color:transparent;padding-inline:10px;margin-inline:-10px}
+.row.is-today .d::after{content:"오늘";margin-left:6px;font-size:.72rem;font-weight:600;color:var(--accent-ink);background:var(--accent);padding:2px 6px;border-radius:999px;vertical-align:2px}
+.legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px;font-size:.95rem;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:18px;height:8px;border-radius:8px;background:var(--accent);display:inline-block}
+.legend i.m{background:repeating-linear-gradient(90deg,var(--accent) 0 4px,transparent 4px 8px);opacity:.55}
+.must{margin-top:28px;background:var(--surface);border-radius:var(--r);padding:22px 24px;display:grid;gap:10px}
+.must h3{font-size:1.02rem}
+.must ol{margin:0;padding-left:1.2em;color:var(--ink-2);font-size:.95rem;display:grid;gap:6px}
+.must b{color:var(--ink)}
+.place{display:flex;flex-direction:column;gap:14px}
+.map{border-radius:var(--r);background:var(--tint);aspect-ratio:4/3;max-width:100%;position:relative;overflow:hidden}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.addr{font-size:var(--step-1);font-weight:500;letter-spacing:-.03em;line-height:1.45}
+.addr small{display:block;font-size:.9rem;color:var(--ink-2);font-weight:400;letter-spacing:0}
+.route{display:grid;gap:0;margin:0}
+.route div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:.95rem}
+.route dt{color:var(--ink-2)} .route dd{margin:0}
+.copy{appearance:none;border:1px solid var(--line);background:none;border-radius:999px;font-family:inherit;font-size:.78rem;padding:2px 10px;margin-left:8px;cursor:pointer;color:var(--ink-2)}
+.pharm{margin-top:56px}
+.pharm h3{margin-bottom:14px}
+.pharm ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pharm li{border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;display:grid;gap:4px}
+.pharm li b{font-weight:600}
+.pharm li span{color:var(--ink-2);font-size:.9rem}
+.pharm li em{font-style:normal;color:var(--accent);font-weight:600;font-size:.9rem}
+@media (max-width:860px){.visit{grid-template-columns:1fr}.pharm ul{grid-template-columns:1fr}.axis,.row{grid-template-columns:4.2em minmax(0,1fr) 6.6em;gap:10px}}
+
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo.real span{position:relative}
+.xray-box{background:#0B1014}
+.xray{position:absolute;inset:0;width:100%;height:100%}
+.entry{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:center;margin-top:8px;background:var(--surface);border-radius:var(--r);padding:16px}
+.entry .photo{aspect-ratio:4/5}
+.entry h3{margin-bottom:6px}
+.entry p{color:var(--ink-2);font-size:1rem}
+/* reviews */
+.reviews-top{display:flex;flex-wrap:wrap;gap:24px 56px;align-items:end;justify-content:space-between;margin-bottom:40px}
+.score{display:flex;align-items:baseline;gap:14px}
+.score b{font-size:clamp(3.4rem,7vw,5rem);font-weight:300;letter-spacing:-.06em;line-height:1;color:var(--accent)}
+.score span{color:var(--ink-2)}
+.score .st{display:block;color:var(--accent);font-size:1.3rem;letter-spacing:.1em}
+.rv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.rv figure{margin:0;background:var(--surface);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:18px}
+.rv .theme{font-weight:700;font-size:var(--step-1);letter-spacing:-.03em}
+.rv blockquote{margin:0;padding:0;border:0;font-size:1.06rem;font-weight:400;color:var(--ink);line-height:1.7}
+.rv blockquote.todo{color:var(--ink-2);border:1.5px dashed var(--line);border-radius:10px;padding:14px;font-size:.98rem}
+.rv figcaption{color:var(--ink-2);font-size:.95rem;margin-top:auto}
+.rv-note{margin-top:20px;color:var(--ink-2);font-size:.95rem}
+/* vaccines */
+.vx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.vx div{border:1.5px solid var(--line);border-radius:var(--r);padding:24px;display:grid;gap:6px}
+.vx b{font-size:var(--step-1);letter-spacing:-.03em}
+.vx span{color:var(--ink-2)}
+@media (max-width:860px){.rv,.vx{grid-template-columns:1fr}.entry{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding-block:48px 64px;color:var(--ink-2);font-size:1rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 48px;justify-content:space-between}
+footer b{color:var(--ink);font-weight:600}
+.draft{background:var(--ink);color:var(--paper);font-size:.9rem;text-align:center;padding:6px 16px}
+@media (max-width:860px){.hero{padding-block:44px 0}.hero-grid{grid-template-columns:1fr;gap:36px}.hero .photo{aspect-ratio:16/11}section.block{padding-block:72px}}
+</style>
+</head>
+<body>
+
+
+<div class="draft">시안입니다 · 사진은 AI로 만든 예시 이미지예요 (입구 사진 제외)</div>
+
+<header class="gnb">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="제일마취통증의학과의원 처음으로">
+      <span class="brand-mark" aria-hidden="true">제</span>
+      <span class="brand-name">제일마취통증의학과<small>신정네거리역 2번 출구 앞</small></span>
+    </a>
+    <nav class="menu" aria-label="주요 메뉴">
+      <a href="#about">병원 소개</a>
+      <a href="#doctor">의료진</a>
+      <a href="#clinics">진료 과목</a>
+      <a href="#reviews">환자 후기</a>
+      <a href="#equipment">의료 장비</a>
+      <a href="#fees">진료비</a>
+      <a href="#visit">진료시간·오시는 길</a>
+    </nav>
+    <a class="call num" href="tel:0226973881"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>02-2697-3881</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <div class="since num"><strong>Since 2000</strong><span>양천구 신정동에서 <span id="years">26</span>년째</span></div>
+          <h1>통증의 근본을,<br>환자의 눈높이에서<br><b>차분하게 설명합니다</b></h1>
+          <p class="lede">제일마취통증의학과의원은 2000년 3월 10일 문을 연 뒤 신정동 이웃의 통증을 돌봐 왔습니다. 마취통증의학과 전문의가 직접 듣고, 원인과 치료 과정을 알기 쉽게 설명해 드립니다.</p>
+          <div class="cta">
+            <a class="btn primary num" href="tel:0226973881"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>전화 상담 02-2697-3881</a>
+            <a class="btn" href="#visit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>오시는 길</a>
+          </div>
+        </div>
+        <div class="photo real">
+          <img src="images/hero-desk.jpg" alt="원목 안내데스크와 대기 의자가 있는 밝은 대기실">
+          <div class="today" id="today" aria-live="polite"><span class="dot"></span><span id="todayText">진료시간 확인 중</span><em id="todayHours"></em></div>
+        </div>
+      </div>
+
+      <div class="scale" aria-labelledby="scaleTitle">
+        <div class="scale-head">
+          <h2 id="scaleTitle">지금 통증은 <b>몇 점</b>인가요?</h2>
+          <p>진료실에서 쓰는 0~10점 통증 척도예요. 숫자를 눌러 보세요.</p>
+        </div>
+        <div class="nrs" role="group" aria-label="통증 점수 0에서 10" id="nrs"></div>
+        <div class="nrs-ends"><span>0 · 통증 없음</span><span>5 · 중간 정도</span><span>10 · 상상할 수 있는 가장 심한 통증</span></div>
+        <div class="nrs-out" id="nrsOut">
+          <div class="big num" id="nrsBig">–</div>
+          <p id="nrsMsg">점수를 고르면 내원 전에 알아 두면 좋은 내용을 보여 드려요. 진료 때 이 점수를 말씀해 주시면 상태를 더 정확히 전달할 수 있어요.</p>
+          <a class="btn" href="tel:0226973881">증상 문의하기</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="kicker">병원 소개</p><h2>아플 때 가장 먼저 떠오르는 <b>동네 통증 의원</b></h2></div>
+        <p class="lede">통증으로 불편한 한 분 한 분의 이야기에 귀 기울입니다. 질환의 원인과 치료 계획을 환자분 눈높이에 맞춰 차분하게 설명드리고, 일상으로 돌아가시는 것을 가장 먼저 생각합니다.</p>
+      </div>
+      <dl class="facts num">
+        <div><dt>개원</dt><dd>2000.03.10</dd></div>
+        <div><dt>진료</dt><dd>전문의 1인<small>1:1 진료</small></dd></div>
+        <div><dt>심평원 평가</dt><dd>1등급<small>2개 항목</small></dd></div>
+        <div><dt>외래 공간</dt><dd>94<small>㎡</small></dd></div>
+      </dl>
+      <div class="values">
+        <div><h3>지역에서 쌓은 신뢰</h3><p>2000년 개원 이래 양천구 신정동 한자리에서 이웃의 통증 건강을 돌봐 왔습니다.</p></div>
+        <div><h3>눈높이에 맞춘 설명</h3><p>지금 상태가 어떤지, 어떤 치료를 왜 하는지 궁금한 점을 충분히 묻고 답하실 수 있습니다.</p></div>
+        <div><h3>세심하고 정직한 진료</h3><p>필요한 치료만 권하고, 환자분이 일상으로 돌아가는 것을 가장 먼저 생각합니다.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="doctor">
+    <div class="wrap">
+      <div class="doc">
+        <div class="photo real"><img src="images/doctor.jpg" alt="원장이 척추 모형을 가리키며 설명하는 모습"></div>
+        <div>
+          <p class="kicker" style="color:var(--accent);font-weight:600;font-size:.92rem;margin-bottom:12px">의료진 소개</p>
+          <div class="doc-name"><h3>이현우</h3><span>대표원장 · 마취통증의학과 전문의</span></div>
+          <p class="lede">전문의 한 명이 처음 상담부터 치료까지 직접 맡아 1:1로 진료합니다.</p>
+          <blockquote>아프다고 무조건 약이나 주사를 권하기보다, 몸에 부담을 줄이면서 통증을 덜 수 있는 가장 정직한 방법을 함께 고민합니다.</blockquote>
+          <div class="proof">
+            <article>
+              <p class="label">건강보험심사평가원 적정성 평가</p>
+              <div class="grade">
+                <div><span>주사제 처방률</span><b>1<small>등급</small></b></div>
+                <div><span>약품목수</span><b>1<small>등급</small></b></div>
+              </div>
+              <p class="note">주사와 약을 꼭 필요한 만큼만 처방한다는 뜻이에요.</p>
+            </article>
+            <article>
+              <p class="label">방문 환자 평점 (캐시닥 방문 인증)</p>
+              <div class="stars num"><b>4.7</b><span>/ 5.0 · 후기 11건</span></div>
+              <div class="bar" aria-hidden="true"><i></i></div>
+              <div class="tags"><span>꼼꼼한 진단</span><span>친절한 설명</span><span>깨끗한 진료 환경</span></div>
+            </article>
+          </div>
+          <div class="cta">
+            <a class="btn" href="#visit">진료 일정 확인</a>
+            <a class="btn" href="#reviews">환자 후기 보기</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="reviews">
+    <div class="wrap">
+      <div class="reviews-top">
+        <div><p class="kicker" style="color:var(--accent);font-weight:600;font-size:.92rem;margin-bottom:12px">환자 후기</p><h2>다녀가신 분들이 <b>자주 하신 이야기</b></h2></div>
+        <div class="score num"><b>4.7</b><span><span class="st" aria-hidden="true">★★★★★</span>5.0 만점 · 캐시닥 방문 인증 후기 11건</span></div>
+      </div>
+      <div class="rv">
+        <figure><p class="theme">꼼꼼한 진단</p><blockquote>의사선생님께서 통증부위를 꼼꼼하게 잘 봐주시고 자세하게 설명해주고 매우 친절하십니다.</blockquote><figcaption class="num">네이버 영수증 인증 · 2026.05</figcaption></figure>
+        <figure><p class="theme">친절한 진료</p><blockquote>병원 후기는 안쓰는데 진짜 친절하시고 진료가 엄청 꼼꼼하세요.</blockquote><figcaption class="num">네이버 영수증 인증 · 2026.02</figcaption></figure>
+        <figure><p class="theme">다시 찾는 병원</p><blockquote>친절하게 잘 상담을 해주세요~</blockquote><figcaption class="num">네이버 영수증 인증 · 10번째 방문 · 2025.11</figcaption></figure>
+      </div>
+      <p class="rv-note">방문을 인증한 환자분들의 후기를 그대로 옮겼습니다. 개인의 경험이며 치료 결과는 사람마다 다를 수 있습니다.</p>
+    </div>
+  </section>
+
+  <section class="block" id="clinics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="kicker">주요 진료 과목</p><h2>부위와 증상에 따라 나눈 <b>5개 클리닉</b></h2></div>
+        <p class="lede">마취통증의학과 진료를 바탕으로 목·허리부터 관절, 신경통까지 증상에 맞춰 비수술로 치료합니다.</p>
+      </div>
+      <div class="clinics">
+        <div class="tablist" role="tablist" aria-label="전문 클리닉" id="tabs"></div>
+        <div class="panel" role="tabpanel" id="panel" tabindex="0"></div>
+      </div>
+      <div class="diseases">
+        <div><h3>척추·경추 질환</h3><p>척추관협착증, 경추·요추 척추질환 등</p></div>
+        <div><h3>관절·어깨 질환</h3><p>골관절염(퇴행성관절증), 회전근개질환 등</p></div>
+        <div><h3>그 밖의 만성·부위별 통증</h3><p>족부·발바닥 통증, 만성질환과 관련된 통증 등</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="vaccines">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="kicker">예방접종</p><h2>통증 치료와 함께 <b>예방접종도 합니다</b></h2></div>
+        <p class="lede">50세 이상이거나 만성질환이 있으면 면역력이 떨어져 대상포진과 폐렴에 걸리기 쉬워요. 접종 여부는 원장님과 상담하세요.</p>
+      </div>
+      <div class="vx">
+        <div><b>대상포진</b><span>50세 이상, 면역력이 떨어진 만성질환자</span></div>
+        <div><b>폐렴구균</b><span>프리베나13</span></div>
+        <div><b>A형·B형 간염</b><span>간염은 간경변이나 간암 등 합병증으로 이어질 수 있어요</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="equipment">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="kicker">의료 장비·진료 환경</p><h2>정확하게 보고, <b>편하게 머무는 곳</b></h2></div>
+        <p class="lede">통증의 원인을 정확히 확인하는 진단 장비와, 안심하고 머무르실 수 있는 깨끗한 공간을 갖추고 있습니다.</p>
+      </div>
+      <div class="equip">
+        <article><div class="photo real"><img src="images/ultrasound.jpg" alt="진료실의 초음파영상진단기와 진료 침대"></div><h3>초음파영상진단기<small>1대</small></h3><p>근육, 힘줄, 관절 주변 조직의 손상과 염증을 실시간 영상으로 확인합니다.</p></article>
+        <article><div class="photo real xray-box"><svg class="xray" viewBox="0 0 400 543" preserveAspectRatio="xMidYMid slice" role="img" aria-label="척추 엑스선 영상을 표현한 그림">
+<defs><linearGradient id="bone" x1="0" x2="1"><stop offset="0" stop-color="#9FB0BA"/><stop offset=".5" stop-color="#F2F6F8"/><stop offset="1" stop-color="#9FB0BA"/></linearGradient>
+<radialGradient id="film" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#2A353C"/><stop offset="1" stop-color="#0B1014"/></radialGradient></defs>
+<rect width="400" height="543" fill="url(#film)"/><rect x="189.0" y="28.0" width="22.0" height="9.0" rx="3.1" fill="url(#bone)"/><rect x="186.4" y="30.7" width="27.3" height="2.9" rx="2" fill="#E8EEF2" opacity=".28"/><rect x="192.0" y="40.2" width="23.7" height="9.4" rx="3.3" fill="url(#bone)"/><rect x="189.1" y="43.0" width="29.3" height="3.0" rx="2" fill="#E8EEF2" opacity=".28"/><rect x="194.6" y="52.8" width="25.3" height="9.8" rx="3.4" fill="url(#bone)"/><rect x="191.6" y="55.7" width="31.4" height="3.1" rx="2" fill="#E8EEF2" opacity=".28"/><rect x="196.8" y="65.8" width="27.0" height="10.2" rx="3.6" fill="url(#bone)"/><rect x="193.5" y="68.8" width="33.4" height="3.3" rx="2" fill="#E8EEF2" opacity=".28"/><rect x="198.1" y="79.1" width="28.6" height="10.6" rx="3.7" fill="url(#bone)"/><rect x="194.7" y="82.3" width="35.5" height="3.4" rx="2" fill="#E8EEF2" opacity=".28"/><rect x="198.6" y="92.9" width="30.3" height="11.0" rx="3.8" fill="url(#bone)"/><rect x="194.9" y="96.2" width="37.5" height="3.5" rx="2" fill="#E8EEF2" opacity=".28"/><rect x="198.0" y="107.1" width="31.9" height="11.3" rx="4.0" fill="url(#bone)"/><rect x="194.2" y="110.5" width="39.6" height="3.6" rx="2" fill="#E8EEF2" opacity=".28"/><rect x="196.4" y="121.6" width="33.6" height="11.7" rx="4.1" fill="url(#bone)"/><rect x="192.4" y="125.1" width="41.6" height="3.8" rx="2" fill="#E8EEF2" opacity=".28"/><rect x="193.8" y="136.6" width="35.2" height="12.1" rx="4.2" fill="url(#bone)"/><rect x="189.6" y="140.2" width="43.7" height="3.9" rx="2" fill="#E8EEF2" opacity=".28"/><rect x="190.4" y="151.9" width="36.9" height="12.5" rx="4.4" fill="url(#bone)"/><rect x="186.0" y="155.6" width="45.7" height="4.0" rx="2" fill="#E8EEF2" opacity=".28"/><rect x="186.3" y="167.6" width="38.5" height="12.9" rx="4.5" fill="url(#bone)"/><rect x="181.7" y="171.5" width="47.8" height="4.1" rx="2" fill="#E8EEF2" opacity=".28"/><rect x="181.8" y="183.7" width="40.2" height="13.3" rx="4.7" fill="url(#bone)"/><rect x="177.0" y="187.7" width="49.8" height="4.3" rx="2" fill="#E8EEF2" opacity=".28"/><rect x="177.2" y="200.2" width="41.8" height="13.7" rx="4.8" fill="url(#bone)"/><rect x="172.2" y="204.3" width="51.9" height="4.4" rx="2" fill="#E8EEF2" opacity=".28"/><rect x="172.7" y="217.1" width="43.5" height="14.1" rx="4.9" fill="url(#bone)"/><rect x="167.5" y="221.3" width="53.9" height="4.5" rx="2" fill="#E8EEF2" opacity=".28"/><rect x="168.6" y="234.4" width="45.1" height="14.5" rx="5.1" fill="url(#bone)"/><rect x="163.2" y="238.8" width="56.0" height="4.6" rx="2" fill="#E8EEF2" opacity=".28"/><rect x="165.2" y="252.1" width="46.8" height="14.9" rx="5.2" fill="url(#bone)"/><rect x="159.6" y="256.5" width="58.0" height="4.8" rx="2" fill="#E8EEF2" opacity=".28"/><rect x="162.6" y="270.2" width="48.4" height="15.3" rx="5.3" fill="url(#bone)"/><rect x="156.8" y="274.7" width="60.1" height="4.9" rx="2" fill="#E8EEF2" opacity=".28"/><rect x="161.0" y="288.6" width="50.1" height="15.7" rx="5.5" fill="url(#bone)"/><rect x="155.0" y="293.3" width="62.1" height="5.0" rx="2" fill="#E8EEF2" opacity=".28"/><rect x="160.4" y="307.5" width="51.7" height="16.0" rx="5.6" fill="url(#bone)"/><rect x="154.2" y="312.3" width="64.2" height="5.1" rx="2" fill="#E8EEF2" opacity=".28"/><rect x="160.9" y="326.7" width="53.4" height="16.4" rx="5.8" fill="url(#bone)"/><rect x="154.5" y="331.6" width="66.2" height="5.3" rx="2" fill="#E8EEF2" opacity=".28"/><rect x="162.2" y="346.3" width="55.0" height="16.8" rx="5.9" fill="url(#bone)"/><rect x="155.6" y="351.4" width="68.3" height="5.4" rx="2" fill="#E8EEF2" opacity=".28"/><rect x="164.4" y="366.4" width="56.7" height="17.2" rx="6.0" fill="url(#bone)"/><rect x="157.6" y="371.5" width="70.3" height="5.5" rx="2" fill="#E8EEF2" opacity=".28"/><rect x="167.0" y="386.8" width="58.3" height="17.6" rx="6.2" fill="url(#bone)"/><rect x="160.0" y="392.1" width="72.4" height="5.6" rx="2" fill="#E8EEF2" opacity=".28"/><rect x="170.0" y="407.6" width="60.0" height="18.0" rx="6.3" fill="url(#bone)"/><rect x="162.8" y="413.0" width="74.4" height="5.8" rx="2" fill="#E8EEF2" opacity=".28"/><path d="M140 432.8 C112 442.8 96 482.8 116 510.8 C140 528.8 176 502.8 200 492.8 C224 502.8 260 528.8 284 510.8 C304 482.8 288 442.8 260 432.8 C240 450.8 160 450.8 140 432.8 Z" fill="url(#bone)" opacity=".85"/><ellipse cx="200" cy="472.8" rx="26" ry="20" fill="#0E1418"/>
+<text x="16" y="24" fill="#9FB0BA" font-size="12" font-family="inherit">L</text></svg><span>그림 · 실제 영상 아님</span></div><h3>일반엑스선촬영장치<small>1대</small></h3><p>척추와 목뼈, 골격 전체의 정렬과 이상 여부를 살펴봅니다.</p></article>
+        <article><div class="photo real"><img src="images/room.jpg" alt="커튼으로 나뉜 치료 침대가 있는 물리치료실"></div><h3>물리치료실 · 94㎡ 외래 공간</h3><p>환자분 동선을 고려해 정돈한 진료 공간을 늘 깨끗하게 관리합니다.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="fees">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="kicker">진료비 안내</p><h2>미리 알 수 있도록 <b>투명하게</b></h2></div>
+        <p class="lede">기본 진찰료와 서류 발급 비용을 안내해 드립니다. 실제 비용은 검사와 치료 내용에 따라 달라질 수 있어요.</p>
+      </div>
+      <div class="tbl">
+        <table class="num">
+          <thead><tr><th>구분</th><th>항목</th><th>비용</th><th>비고</th></tr></thead>
+          <tbody>
+            <tr><td><span class="pill">건강보험 급여</span></td><td>기본 대면 진찰료<span class="sub">본인부담금 기준</span></td><td class="price">5,600원</td><td>6~64세 기준. 검사·물리치료·주사 처치 시 별도</td></tr>
+            <tr><td><span class="pill out">비급여 제증명</span></td><td>일반 진단서</td><td class="price">10,000원</td><td>1통 기준</td></tr>
+            <tr><td><span class="pill out">비급여 제증명</span></td><td>통원 확인서 (진료확인서)</td><td class="price">1,000원</td><td>1통 기준</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="notes">
+        <li>증상, 추가 검사(X-ray, 초음파 등), 물리치료와 주사 처치 여부에 따라 최종 본인부담금은 달라집니다.</li>
+        <li>서류 발급 문의는 내원 전에 전화(02-2697-3881)로 주시면 안내해 드립니다.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="visit">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="kicker">진료시간·오시는 길</p><h2>2호선 신정네거리역 <b>2번 출구 바로 앞</b></h2></div>
+        <p class="lede">한경빌딩 5층이에요. 엘리베이터가 있어 어르신이나 통증이 심한 분도 편하게 오실 수 있습니다.</p>
+      </div>
+      <div class="visit">
+        <div>
+          <div class="week num" id="week">
+            <div class="axis" aria-hidden="true"><span></span><div class="ticks"><span style="left:0%">09</span><span style="left:33.3%">12</span><span style="left:66.6%">15</span><span style="left:100%">18</span></div><span></span></div>
+          </div>
+          <div class="legend"><span><i></i>진료</span><span><i class="m"></i>단축 진료일 수 있음 (전화 확인)</span></div>
+          <div class="must">
+            <h3>오시기 전에 확인해 주세요</h3>
+            <ol>
+              <li><b>접수는 진료 종료 30분 전에 마감</b>됩니다.</li>
+              <li>병원 사정으로 진료 일정이 바뀔 수 있어요. 방문 전 <b>전화로 당일 진료 여부</b>를 확인해 주세요.</li>
+            </ol>
+          </div>
+        </div>
+        <div class="place">
+          <div class="map" role="img" aria-label="신정네거리역 2번 출구와 한경빌딩 위치 약도">
+            <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <rect width="400" height="300" fill="var(--tint)"/>
+              <rect x="0" y="128" width="400" height="44" fill="var(--surface)"/>
+              <rect x="178" y="0" width="44" height="300" fill="var(--surface)"/>
+              <text x="12" y="156" font-size="12" fill="var(--ink-2)" font-family="inherit">중앙로</text>
+              <text x="230" y="20" font-size="12" fill="var(--ink-2)" font-family="inherit">신월로</text>
+              <circle cx="232" cy="180" r="9" fill="var(--ok)"/>
+              <text x="232" y="184" font-size="10" fill="#fff" text-anchor="middle" font-weight="700" font-family="inherit">2</text>
+              <text x="246" y="200" font-size="11" fill="var(--ink-2)" font-family="inherit">2번 출구</text>
+              <rect x="244" y="212" width="92" height="56" rx="8" fill="var(--accent)"/>
+              <text x="290" y="236" font-size="12" fill="var(--accent-ink)" text-anchor="middle" font-weight="700" font-family="inherit">한경빌딩 5층</text>
+              <text x="290" y="254" font-size="10" fill="var(--accent-ink)" text-anchor="middle" font-family="inherit">제일마취통증</text>
+            </svg>
+          </div>
+          <div class="entry">
+            <div class="photo real"><img src="images/entrance.jpg" alt="한경빌딩 5층 제일마취통증의학과 입구. 유리문 옆에 세로 간판이 있습니다." width="447" height="533"></div>
+            <div><h3>5층에서 내리면 바로 입구예요</h3><p>엘리베이터에서 내려 파란 세로 간판이 보이는 유리문으로 들어오세요.</p></div>
+          </div>
+          <p class="addr">서울특별시 양천구 중앙로 275, 5층<small>신정동, 한경빌딩 · 약도는 참고용 그림이에요</small></p>
+          <dl class="route">
+            <div><dt>지하철</dt><dd>2호선 신정네거리역 2번 출구 바로 앞, 걸어서 1~2분</dd></div>
+            <div><dt>건물</dt><dd>엘리베이터로 5층까지</dd></div>
+            <div><dt>주차</dt><dd>주차 공간이 좁아요. 가능하면 지하철·버스를 이용해 주세요.</dd></div>
+            <div><dt>전화</dt><dd class="num">02-2697-3881 <button class="copy" type="button" data-copy="02-2697-3881" id="copyTel">복사</button><br><span style="color:var(--ink-2);font-size:.88rem">안심번호 0503-5241-1201</span></dd></div>
+          </dl>
+          <div class="cta" style="margin-top:6px">
+            <a class="btn primary" href="https://map.naver.com/p/search/%EC%A0%9C%EC%9D%BC%EB%A7%88%EC%B7%A8%ED%86%B5%EC%A6%9D%EC%9D%98%ED%95%99%EA%B3%BC%EC%9D%98%EC%9B%90" target="_blank" rel="noopener">네이버 지도로 길찾기</a>
+            <a class="btn" href="https://map.kakao.com/?q=%EC%A0%9C%EC%9D%BC%EB%A7%88%EC%B7%A8%ED%86%B5%EC%A6%9D%EC%9D%98%ED%95%99%EA%B3%BC%EC%9D%98%EC%9B%90" target="_blank" rel="noopener">카카오맵</a>
+          </div>
+        </div>
+      </div>
+      <div class="pharm">
+        <h3>가까운 약국</h3>
+        <ul>
+          <li><b>행복한약국</b><span>중앙로 275 (같은 건물)</span><em>1m</em></li>
+          <li><b>신정내곁에약국</b><span>중앙로 273, 1층</span><em>16m</em></li>
+          <li><b>새무지개약국</b><span>신월로 282, 2층</span><em>35m</em></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>제일마취통증의학과의원</b><br>대표원장 이현우 · 서울특별시 양천구 중앙로 275, 5층 (신정동, 한경빌딩)</div>
+    <div class="num">대표전화 02-2697-3881<br>평일 09:00–18:00 · 토 09:00–12:30 · 일·공휴일 휴진</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // years since opening
+  var open=new Date(2000,2,10), now=new Date();
+  var y=now.getFullYear()-open.getFullYear(); if(now<new Date(now.getFullYear(),2,10)) y--;
+  document.getElementById('years').textContent=y;
+
+  // pain scale
+  var msgs=[
+    [0,'통증이 없어요. 다만 움직일 때만 아프거나 아팠다 말았다 한다면 진료 때 꼭 말씀해 주세요.'],
+    [3,'<b>가벼운 통증</b>이에요. 일상은 가능하지만 2주 넘게 이어지거나 자꾸 반복되면 원인을 확인해 보시는 게 좋아요.'],
+    [6,'<b>중간 정도의 통증</b>이에요. 잠이나 일, 집안일에 방해가 된다면 진료를 받아 보세요.'],
+    [10,'<b>심한 통증</b>이에요. 참지 마시고 전화로 당일 진료 가능 여부를 확인한 뒤 내원해 주세요. 갑자기 힘이 빠지거나 감각이 없어지면 바로 응급실로 가셔야 해요.']
+  ];
+  var nrs=document.getElementById('nrs'), big=document.getElementById('nrsBig'), msg=document.getElementById('nrsMsg');
+  for(var i=0;i<=10;i++){(function(i){
+    var b=document.createElement('button'); b.type='button'; b.id='nrs'+i; b.style.setProperty('--h',i);
+    b.setAttribute('aria-pressed','false'); b.setAttribute('aria-label',i+'점');
+    b.innerHTML='<span class="n">'+i+'</span><i></i>';
+    b.addEventListener('click',function(){
+      nrs.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed','false')});
+      b.setAttribute('aria-pressed','true'); big.textContent=i;
+      for(var k=0;k<msgs.length;k++){ if(i<=msgs[k][0]){ msg.innerHTML=msgs[k][1]; break; } }
+    });
+    nrs.appendChild(b);
+  })(i)}
+
+  // clinics tabs
+  var clinics=[
+    {n:'척추클리닉',s:'목·허리',d:'목과 허리 통증, 신경이 눌려 생기는 저림을 덜고 척추의 구조적인 질환을 집중해서 관리합니다.',w:'목·허리 통증, 다리나 팔로 뻗치는 저림, 오래 서 있거나 걸으면 심해지는 통증',c:'척추관협착증, 경추·요추 척추질환'},
+    {n:'관절클리닉',s:'어깨·무릎·손목·발목',d:'어깨, 무릎, 손목, 발목 등 주요 관절의 퇴행성 변화와 염증을 치료합니다.',w:'계단을 오를 때 무릎 통증, 팔을 들기 어려운 어깨, 붓고 뻣뻣한 관절',c:'골관절염(퇴행성관절증), 회전근개질환'},
+    {n:'신경통증클리닉',s:'신경통',d:'신경이 손상되거나 자극을 받아 생기는 급성·만성 신경통을 부위별로 관리합니다.',w:'찌릿하거나 화끈거리는 통증, 스치기만 해도 아픈 감각, 오래가는 저림',c:'부위별 급성·만성 신경통'},
+    {n:'통증치료센터',s:'전신 통증',d:'몸 곳곳의 일상적인 통증 원인을 진단하고, 수술 없이 맞춤 치료로 완화합니다.',w:'원인을 모르는 뻐근함, 자주 재발하는 근육통, 만성질환과 함께 오는 통증',c:'족부·발바닥 통증, 만성질환 관련 통증'},
+    {n:'물리치료센터',s:'회복',d:'관절이 움직이는 범위를 되찾고 통증을 줄이도록 돕는 물리치료 공간입니다.',w:'치료 후 회복 관리, 굳은 관절, 반복되는 근육 긴장',c:'관절 가동 범위 회복, 통증 완화'}
+  ];
+  var tabs=document.getElementById('tabs'), panel=document.getElementById('panel');
+  function show(i){
+    tabs.querySelectorAll('button').forEach(function(x,j){x.setAttribute('aria-selected',j===i?'true':'false');x.tabIndex=j===i?0:-1});
+    var c=clinics[i];
+    panel.setAttribute('aria-labelledby','tab'+i);
+    panel.innerHTML='<h3>'+c.n+'</h3><p>'+c.d+'</p><dl><div><dt>이럴 때</dt><dd>'+c.w+'</dd></div><div><dt>주요 질환</dt><dd>'+c.c+'</dd></div></dl><a class="btn primary" href="tel:0226973881">내 증상 문의하기</a>';
+  }
+  clinics.forEach(function(c,i){
+    var b=document.createElement('button'); b.type='button'; b.role='tab'; b.id='tab'+i; b.setAttribute('aria-controls','panel');
+    b.innerHTML='<span>'+c.n+' <small>'+c.s+'</small></span>';
+    b.addEventListener('click',function(){show(i)});
+    b.addEventListener('keydown',function(e){var k=e.key==='ArrowDown'?1:e.key==='ArrowUp'?-1:0;if(k){e.preventDefault();var n=(i+k+5)%5;show(n);document.getElementById('tab'+n).focus()}});
+    tabs.appendChild(b);
+  });
+  show(0);
+
+  // weekly hours (minutes from 09:00, span 540 = 18:00)
+  var days=[
+    {d:'월',o:[0,540],l:[240,300]},{d:'화',o:[0,540],l:[240,300]},{d:'수',o:[0,540],l:[240,300],m:[240,540]},
+    {d:'목',o:[0,540],l:[240,300]},{d:'금',o:[0,540],l:[240,300]},{d:'토',o:[0,210]},{d:'일·공휴일'}
+  ];
+  var week=document.getElementById('week'), W=540;
+  function hm(m){var t=540+m;return String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')}
+  var kst=new Date(Date.now()+ (now.getTimezoneOffset()+540)*60000);
+  var wd=kst.getDay(); var todayIdx=wd===0?6:wd-1;
+  days.forEach(function(x,i){
+    var r=document.createElement('div'); r.className='row'+(x.o?'':' closed')+(i===todayIdx?' is-today':'');
+    var bars='';
+    if(x.o){
+      if(x.m){bars+='<i style="left:0;width:'+(x.m[0]/W*100)+'%"></i><i class="maybe" style="left:'+(x.m[0]/W*100)+'%;width:'+((x.m[1]-x.m[0])/W*100)+'%"></i>';}
+      else bars+='<i style="left:'+(x.o[0]/W*100)+'%;width:'+((x.o[1]-x.o[0])/W*100)+'%"></i>';
+      if(x.l) bars+='<i class="lunch" style="left:'+(x.l[0]/W*100)+'%;width:'+((x.l[1]-x.l[0])/W*100)+'%"></i>';
+    }
+    var t=x.o?hm(x.o[0])+'–'+hm(x.o[1]):'휴진';
+    r.innerHTML='<span class="d">'+x.d+'</span><div class="track" aria-hidden="true">'+bars+'</div><span class="t">'+t+'</span>';
+    week.appendChild(r);
+  });
+  var lun=document.createElement('p'); lun.style.cssText='font-size:.85rem;color:var(--ink-2);margin-top:10px';
+  lun.textContent='평일 점심시간 13:00–14:00 · 토요일은 점심시간 없이 진료 · 수요일은 오후 단축 진료(09:00–13:00)일 수 있어요';
+  week.appendChild(lun);
+
+  // today status (KST)
+  var t=kst.getHours()*60+kst.getMinutes()-540, x=days[todayIdx], box=document.getElementById('today'), tt=document.getElementById('todayText'), th=document.getElementById('todayHours');
+  if(!x.o){tt.innerHTML='<b>오늘은 휴진</b>이에요';th.textContent='';}
+  else{
+    th.textContent=hm(x.o[0])+'–'+hm(x.o[1]);
+    if(t<x.o[0]) tt.innerHTML='<b>오늘 9시부터 진료</b>해요';
+    else if(x.l && t>=x.l[0] && t<x.l[1]){tt.innerHTML='<b>점심시간</b>이에요 · 14시부터 진료';}
+    else if(t<x.o[1]-30){box.classList.add('open');tt.innerHTML='<b>지금 진료 중</b>이에요';}
+    else if(t<x.o[1]) tt.innerHTML='<b>오늘 접수가 마감</b>됐어요';
+    else tt.innerHTML='<b>오늘 진료가 끝났어요</b>';
+  }
+
+  // copy phone
+  var cp=document.getElementById('copyTel');
+  cp.addEventListener('click',function(){
+    var v=cp.getAttribute('data-copy');
+    try{navigator.clipboard.writeText(v).then(function(){cp.textContent='복사됨'},function(){cp.textContent=v})}catch(e){cp.textContent=v}
+  });
+})();
+</script>
+
+</body>
+</html>
